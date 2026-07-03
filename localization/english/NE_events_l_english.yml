@@ -8,3 +8,8 @@ NE_rhovanion_events.0001.a: "Let us rebuild the High Hall at [GetTitleByKey('c_a
 NE_rhovanion_events.0002.t: "The Restoration of Vidusbaurg"
 NE_rhovanion_events.0002.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the High Hall of Alcisbaurg. Why should we not restore the kingdom's other ancient capital?"
 NE_rhovanion_events.0002.a: "[GetTitleByKey('c_east_bight').GetNameNoTier], birthplace of Vidugavia, shall be restored."
+
+
+NE_anduin_events.0001.t: "The Great Fortress of Framsburg"
+NE_anduin_events.0001.desc: "We have restored the Éothéod Kingdom to it's rightful place in the Anduin Vale. Now let us fortify the capital at Framsburg further to ensure the Kingdom's continued survival."
+NE_anduin_events.0001.a: "Begin construction of a great fortress at [GetTitleByKey('c_framsburg').GetNameNoTier]."

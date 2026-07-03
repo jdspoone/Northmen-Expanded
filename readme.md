@@ -1,16 +1,16 @@
 ﻿# Northmen Expanded - A submod for LotR: Realms in Exile
 
-A simple submod for Realms in Exile adding more decisions and flavor content for the various Northmen heritage cultures.
+A simple submod for Realms in Exile adding more decisions and flavor content for the various Northmen (and Eotheod) heritage cultures. The mod is fairly small at the moment, but I have a backlog of ideas that I will be slowly chipping away at!
 
 ## Current Features
 
 ### Rhovanirim content:
 
-- New decisions for Rhovanirim rulers who have restored the Kingdom of Rhovanion to rebuild the other ancient capital of Rhovanion
+- Rhovanirim rulers who have restored the Kingdom of Rhovanion can now rebuild the other ancient capital of Rhovanion
 
-### Framling content:
+### Framling/Leofring content:
 
-- Coming soon!
+- Eotheod heritage rulers can further upgrade Framsburg after restoring the Eotheod Kingdom
 
 ## Dependencies
 - [LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)

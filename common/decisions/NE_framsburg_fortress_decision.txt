@@ -1,0 +1,68 @@
+﻿NE_framsburg_fortress_decision = {
+
+	title = NE_framsburg_fortress_decision_title
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+
+	selection_tooltip = NE_framsburg_fortress_decision_tooltip
+	desc = NE_framsburg_fortress_decision_desc
+	confirm_text = NE_framsburg_fortress_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	is_shown = {
+		has_title = title:k_eotheod
+
+		culture = {
+			has_cultural_pillar = heritage_eotheod
+		}
+	}
+
+
+	cost = {
+		gold = 1500
+	}
+
+
+	is_valid = {
+		has_title = title:d_ronen_in_anduin
+
+        title:b_framsburg.title_province = {
+			has_building = wonder_framsburg_03
+        }
+
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+        trigger_event = NE_anduin_events.0001
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 48
+		empire = 36
+		hegemony = 24
+	}
+}

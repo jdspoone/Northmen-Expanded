@@ -10,3 +10,9 @@ NE_restore_vidusbaurg_decision_title: "Restore the Golden Hall of Vidusbaurg"
 NE_restore_vidusbaurg_decision_tooltip: "Restore the Golden Hall of Vidusbaurg"
 NE_restore_vidusbaurg_decision_desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the High Hall of Alcisbaurg. Why should we not restore the kingdom's other ancient capital?"
 NE_restore_vidusbaurg_decision_confirm: "Begin preparations for the restoration of the Golden Hall!"
+
+
+NE_framsburg_fortress_decision_title: "Build a great fortress at Framsburg"
+NE_framsburg_fortress_decision_tooltip: "Build a great fortress at Framsburg"
+NE_framsburg_fortress_decision_desc: "With the restoration of the Éothéod Kingdom, Framsburg should be further fortified with a great stone fortress!"
+NE_framsburg_fortress_decision_confirm: "Raise a fortress worthy of the capital!"

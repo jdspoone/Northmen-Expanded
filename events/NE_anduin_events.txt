@@ -1,0 +1,26 @@
+﻿namespace = NE_anduin_events
+
+
+NE_anduin_events.0001 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_anduin_events.0001.t
+	desc = NE_anduin_events.0001.desc
+	theme = rohan_theme
+	override_background = { 
+		reference = carrock
+    }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+		
+	option = { 
+		name = NE_anduin_events.0001.a
+
+        title:b_framsburg.title_province = {
+            remove_building = wonder_framsburg_03
+            add_special_building = wonder_framsburg_fortress
+        }
+	}
+}

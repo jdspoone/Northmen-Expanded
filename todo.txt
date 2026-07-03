@@ -1,24 +1,22 @@
-﻿Additional upgrade levels for Framsburg
+﻿Additional upgrade levels for Melburg, The Walled Port City of Melburg?
 
-Additional upgrade levels for Melsburg
-
-Great projects for Framsburg/Melsburg...
+Great projects for Framsburg/Melburg?
 
 Special cavalry units for holders of the Eothod kingdom, similar to Rohan and the Riders of Rohan
 
-Modify decision to claim Gundabad pass so it doesn't require an independent is_independent_ruler
+Eothod royal guard unit, available to holders of fully upgraded Framsburg, similar to Rhovanion
+
+Modify decision to claim Gundabad pass so it doesn't require being an indepedent ruler
 
 Decision to restore the Kingdom of Rhovanion as a descendant culture
 
 Decision for holders of the Rohan or Nan Anduin empire titles for claims to the other...
 
 Extend Eothod kingdom decision to allow for addition of final outstanding duchy and removal of rump kingdom
+    -subdue the valemen?
 
 Add decision for rulers of Eothod kingdom to get ability to sail in major rivers, from Gondor?
-
-Add special port building at the mouth of the Anduin, maybe a great project?
-
-Holders of Framsburg can recruit special MaA unit from capital special building, similar to Rhovanion
+    -perhaps as a result of holding the walled port city of melburg?
 
 Expand virtues/sins for Liffrea faith
 
