@@ -24,3 +24,31 @@ NE_anduin_events.0001 = {
         }
 	}
 }
+
+
+namespace = NE_anduin_events
+
+
+NE_anduin_events.0002 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_anduin_events.0002.t
+	desc = NE_anduin_events.0002.desc
+	theme = rohan_theme
+	override_background = { 
+		reference = carrock
+    }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+		
+	option = { 
+		name = NE_anduin_events.0002.a
+
+        title:b_melburg.title_province = {
+            remove_building = wonder_melburg_walls_02
+            add_special_building = wonder_melburg_walled_port
+        }
+	}
+}

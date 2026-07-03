@@ -13,3 +13,8 @@ NE_rhovanion_events.0002.a: "[GetTitleByKey('c_east_bight').GetNameNoTier], birt
 NE_anduin_events.0001.t: "The Great Fortress of Framsburg"
 NE_anduin_events.0001.desc: "We have restored the Éothéod Kingdom to it's rightful place in the Anduin Vale. Now let us fortify the capital at Framsburg further to ensure the Kingdom's continued survival."
 NE_anduin_events.0001.a: "Begin construction of a great fortress at [GetTitleByKey('c_framsburg').GetNameNoTier]."
+
+
+NE_anduin_events.0002.t: "The Walled Port City of Melburg"
+NE_anduin_events.0002.desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
+NE_anduin_events.0002.a: "Expand the stone walls and river port of [GetTitleByKey('c_melburg').GetNameNoTier]."

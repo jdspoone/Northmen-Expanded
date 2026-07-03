@@ -4,3 +4,7 @@
 
 # 1.0.1
 - Added decision for Eotheod heritage rulers who have restored the Eotheod Kingdom to further upgrade Framsburg
+
+# 1.0.2
+- Minor adjustments to bonuses of Framsburg Fortress
+- Added decision for Eotheod or Northron heritage rulers who hold either the Eothod Kingdom or the Anduin Vale Kingdom to further upgrade Melburg

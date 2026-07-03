@@ -1,6 +1,6 @@
 ﻿# Northmen Expanded - A submod for LotR: Realms in Exile
 
-A simple submod for Realms in Exile adding more decisions and flavor content for the various Northmen (and Eotheod) heritage cultures. The mod is fairly small at the moment, but I have a backlog of ideas that I will be slowly chipping away at!
+A simple submod for Realms in Exile adding more decisions, special buildings, and flavor content for the various Northmen (Northron and Eotheod heritage) cultures. The mod is fairly small at the moment, but I have a backlog of ideas that I will be slowly chipping away at!
 
 ## Current Features
 
@@ -11,6 +11,11 @@ A simple submod for Realms in Exile adding more decisions and flavor content for
 ### Framling/Leofring content:
 
 - Eotheod heritage rulers can further upgrade Framsburg after restoring the Eotheod Kingdom
+- Eotheod heritage rulers can further upgrade Melburg after restoring the Eotheod Kingdom
+
+### Woodman/Valeman content
+
+- Northron heritage rulers can further upgrade Melburg if they hold the Anduin Vale Kingdom
 
 ## Dependencies
 - [LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)

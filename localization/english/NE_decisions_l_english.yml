@@ -16,3 +16,9 @@ NE_framsburg_fortress_decision_title: "Build a great fortress at Framsburg"
 NE_framsburg_fortress_decision_tooltip: "Build a great fortress at Framsburg"
 NE_framsburg_fortress_decision_desc: "With the restoration of the Éothéod Kingdom, Framsburg should be further fortified with a great stone fortress!"
 NE_framsburg_fortress_decision_confirm: "Raise a fortress worthy of the capital!"
+
+
+NE_melburg_walled_port_decision_title: "Extend the fortifications of Melburg"
+NE_melburg_walled_port_decision_tooltip: "Extend the fortifications of Melburg"
+NE_melburg_walled_port_decision_desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
+NE_melburg_walled_port_decision_confirm: "Let industry and commerce truly return to Melburg!"

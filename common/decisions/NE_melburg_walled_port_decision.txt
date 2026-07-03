@@ -1,0 +1,74 @@
+﻿NE_melburg_walled_port_decision = {
+
+	title = NE_melburg_walled_port_decision_title
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+
+	selection_tooltip = NE_melburg_walled_port_decision_tooltip
+	desc = NE_melburg_walled_port_decision_desc
+	confirm_text = NE_melburg_walled_port_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	is_shown = {
+        OR = {
+            has_title = title:k_eotheod
+            has_title = title:k_anduin_vale
+        }
+
+		culture = {
+            OR = {
+                has_cultural_pillar = heritage_eotheod
+                has_cultural_pillar = heritage_northron
+            }
+		}
+	}
+
+
+	cost = {
+		gold = 1500
+	}
+
+
+	is_valid = {
+		has_title = title:d_carrock_vale
+
+        title:c_melburg.title_province = {
+			has_building = wonder_melburg_walls_02
+        }
+
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+        trigger_event = NE_anduin_events.0002
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 48
+		empire = 36
+		hegemony = 24
+	}
+}

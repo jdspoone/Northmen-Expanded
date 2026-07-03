@@ -49,3 +49,52 @@
 	type = special
 	flag = travel_point_of_interest_martial
 }
+
+
+wonder_melburg_walled_port = {
+	construction_time = very_slow_construction_time
+	flag = fully_upgraded
+	type_icon = "icon_structure_walls_of_benin.dds"
+
+	construction_time = slow_construction_time
+
+	effect_desc = {
+		desc = sailing_activity_cost_discount_major_desc
+	}
+	
+	cost_gold = 3000
+	can_construct = {
+		scope:holder ?= {
+			culture = {
+				has_innovation = innovation_hoardings
+			}
+			OR = {
+				culture = { has_cultural_pillar = heritage_northron }
+				culture = { has_cultural_pillar = heritage_eotheod }
+			}
+		}
+	}
+
+	character_modifier = {
+        monthly_prestige = 0.5
+	}
+
+	county_modifier = {
+		hostile_raid_time = 1
+		development_growth_factor = 0.25
+	}
+
+	province_modifier = {
+		fort_level = normal_building_fort_level_tier_3
+		garrison_size = 0.25
+		supply_limit_mult = 0.5
+        tax_mult = 0.5
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+	flag = travel_point_of_interest_stewardship
+}
