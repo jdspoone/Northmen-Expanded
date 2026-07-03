@@ -16,7 +16,7 @@ A simple submod for Realms in Exile adding more decisions and flavor content for
 - [LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)
 
 ## Compatibility
-At present, this mod does not override any basegame or Realms in Exile specific definitions, and should be compatible with any other submod for Realms in Exile.
+At present, this mod does not override any basegame or Realms specific definitions, and should be compatible with any other submod for Realms in Exile.
 
 ## Feedback
 Please feel free to leave feedback or suggestions in the comments!

@@ -10,13 +10,3 @@ NE_restore_vidusbaurg_decision_title: "Restore the Golden Hall of Vidusbaurg"
 NE_restore_vidusbaurg_decision_tooltip: "Restore the Golden Hall of Vidusbaurg"
 NE_restore_vidusbaurg_decision_desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the High Hall of Alcisbaurg. Why should we not restore the kingdom's other ancient capital?"
 NE_restore_vidusbaurg_decision_confirm: "Begin preparations for the restoration of the Golden Hall!"
-
-
-NE_rhovanion_events.0001.t: "The Restoration of Alcisbaurg"
-NE_rhovanion_events.0001.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the Golden Hall of Vidusbaurg. Why should we not restore the kingdom's other ancient capital?"
-NE_rhovanion_events.0001.a: "Let us rebuild the High Hall at [GetTitleByKey('c_alcisbaurg').GetNameNoTier]."
-
-
-NE_rhovanion_events.0001.t: "The Restoration of Vidusbaurg"
-NE_rhovanion_events.0001.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the High Hall of Alcisbaurg. Why should we not restore the kingdom's other ancient capital?"
-NE_rhovanion_events.0001.a: "[GetTitleByKey('c_east_bight').GetNameNoTier], birthplace of Vidugavia, shall be restored."
