@@ -1,0 +1,107 @@
+﻿NE_restore_alcisbaurg_decision = {
+
+	title = NE_restore_alcisbaurg_decision_title
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rhovanion_01.dds"
+	}
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 12
+		empire = 12
+		hegemony = 12
+	}
+
+
+	ai_potential = {
+		always = yes
+	}
+
+
+	ai_will_do = {
+		base = 100
+	}
+
+
+	selection_tooltip = NE_restore_alcisbaurg_decision_tooltip
+	desc = NE_restore_alcisbaurg_decision_desc
+	confirm_text = NE_restore_alcisbaurg_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	is_shown = {
+        has_title = title:k_rhovanion
+
+		culture = {
+			has_cultural_pillar = heritage_northron
+		}
+
+		# The High Hall of Alcisbaurg does not already exist
+        title:b_alcisbaurg.title_province = {
+            NOT = {
+				OR = {
+					has_special_building_slot = yes
+					has_building = wonder_high_hall_alcisbaurg					
+				}
+            }
+        }
+	}
+
+
+	is_valid = {
+		OR = {
+			has_title = title:c_alcisbaurg
+			any_vassal = {
+				has_title = title:c_alcisbaurg
+			}
+		}
+
+		OR = {
+			culture = culture:rhovanorim
+			AND = {
+				culture = {
+					has_cultural_pillar = heritage_northron
+					OR = {
+						has_cultural_tradition = tradition_a_people_reforged
+						has_cultural_tradition = tradition_the_people_of_the_plains
+					}
+					
+				}
+			}
+		}
+
+        title:b_alcisbaurg.title_province = {
+            culture = {
+				has_cultural_pillar = heritage_northron
+            }
+        }
+
+		# The Golden Hall of Vidusbaurg has been constructed
+        title:b_vidusbaurg.title_province = {
+			has_building = wonder_golden_hall_vidusbaurg
+        }
+
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	cost = {
+		gold = 500
+		prestige = 1000 
+	}
+
+
+	effect = {
+        trigger_event = NE_rhovanion_events.0001
+	}
+}

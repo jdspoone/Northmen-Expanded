@@ -1,0 +1,45 @@
+﻿namespace = NE_rhovanion_events
+
+
+NE_rhovanion_events.0001 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_rhovanion_events.0001.t
+	desc = NE_rhovanion_events.0001.desc
+	theme = rohan_theme
+	override_background = { reference = plains }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+		
+	option = { 
+		name = NE_rhovanion_events.0001.a
+
+        title:b_alcisbaurg.title_province = {
+			add_special_building_slot = wonder_high_hall_alcisbaurg
+		}
+	}
+}
+
+
+NE_rhovanion_events.0002 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_rhovanion_events.0002.t
+	desc = NE_rhovanion_events.0002.desc
+	theme = rohan_theme
+	override_background = { reference = plains }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+		
+	option = {
+		name = NE_rhovanion_events.0002.a
+
+        title:b_vidusbaurg.title_province = {
+			add_special_building_slot = wonder_golden_hall_vidusbaurg
+		}
+	}
+}

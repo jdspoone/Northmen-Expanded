@@ -1,0 +1,25 @@
+﻿Additional upgrade levels for Framsburg
+
+Additional upgrade levels for Melsburg
+
+Great projects for Framsburg/Melsburg...
+
+Special cavalry units for holders of the Eothod kingdom, similar to Rohan and the Riders of Rohan
+
+Modify decision to claim Gundabad pass so it doesn't require an independent is_independent_ruler
+
+Decision to restore the Kingdom of Rhovanion as a descendant culture
+
+Decision for holders of the Rohan or Nan Anduin empire titles for claims to the other...
+
+Extend Eothod kingdom decision to allow for addition of final outstanding duchy and removal of rump kingdom
+
+Add decision for rulers of Eothod kingdom to get ability to sail in major rivers, from Gondor?
+
+Add special port building at the mouth of the Anduin, maybe a great project?
+
+Holders of Framsburg can recruit special MaA unit from capital special building, similar to Rhovanion
+
+Expand virtues/sins for Liffrea faith
+
+Add dynasty modifier to Eothod kingdom house similar to what Beorn gets for making the Empire title...
