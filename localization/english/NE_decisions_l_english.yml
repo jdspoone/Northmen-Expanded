@@ -12,14 +12,14 @@ NE_restore_vidusbaurg_decision_desc: "We have reclaimed the [rhovanion_kingdom|E
 NE_restore_vidusbaurg_decision_confirm: "Begin preparations for the restoration of the Golden Hall!"
 
 
-NE_framsburg_fortress_decision_title: "Build a great fortress at Framsburg"
-NE_framsburg_fortress_decision_tooltip: "Build a great fortress at Framsburg"
+NE_framsburg_fortress_decision_title: "Build a Great Fortress at Framsburg"
+NE_framsburg_fortress_decision_tooltip: "Build a Great Fortress at Framsburg"
 NE_framsburg_fortress_decision_desc: "With the restoration of the Éothéod Kingdom, Framsburg should be further fortified with a great stone fortress!"
 NE_framsburg_fortress_decision_confirm: "Raise a fortress worthy of the capital!"
 
 
-NE_melburg_walled_port_decision_title: "Extend the fortifications of Melburg"
-NE_melburg_walled_port_decision_tooltip: "Extend the fortifications of Melburg"
+NE_melburg_walled_port_decision_title: "Extend the Fortifications of Melburg"
+NE_melburg_walled_port_decision_tooltip: "Extend the Fortifications of Melburg"
 NE_melburg_walled_port_decision_desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
 NE_melburg_walled_port_decision_confirm: "Let industry and commerce truly return to Melburg!"
 
@@ -30,7 +30,7 @@ NE_integrate_parth_celebrant_decision_desc: "Our wayward kin the Leofring must b
 NE_integrate_parth_celebrant_decision_confirm: "Claim Parth Celebrant for the Éothéod!"
 
 
-NE_claim_calenardhon_decision_title: "Claim dominion over the Rohirrim"
-NE_claim_calenardhon_decision_tooltip: "Claim dominion over the Rohirrim"
+NE_claim_calenardhon_decision_title: "Claim Dominion Over the Rohirrim"
+NE_claim_calenardhon_decision_tooltip: "Claim Dominion over the Rohirrim"
 NE_claim_calenardhon_decision_desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
 NE_claim_calenardhon_decision_confirm: "Declare our claim to Calenardhon!"
