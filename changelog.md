@@ -16,3 +16,9 @@
 - Minor adjustments to bonuses of Framsburg Fortress and Walled Port City of Melburg for balance
 - Fixed description for Walled Port City of Melburg special building
 - Added decision for Eotheod heritage rulers holding both the Eotheod Kingdom and the Anduin Vale Empire to get a pressed claim to the Calenardhon Empire
+
+# 1.0.5
+- Further adjustments to bonuses of Framsburg Fortress and Walled City of Melburg for balance
+- Minor adjustments to requirements for decisions to upgrade Framsburg and Melburg
+- Improved visibility of various decisions and their effects prior to hard requirements being met and decisions being taken
+- Text formatting improvements
