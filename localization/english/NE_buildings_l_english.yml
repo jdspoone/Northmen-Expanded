@@ -8,4 +8,4 @@ building_wonder_framsburg_fortress_desc: "A great stone fortress recalling the a
 building_type_wonder_melburg_walled_port: "$building_wonder_melburg_walled_port$"
 building_type_wonder_melburg_walled_port_desc: "$building_wonder_melburg_walled_port$"
 building_wonder_melburg_walled_port: "The Walled Port City of Melburg"
-building_wonder_melburg_walled_port: "The stone walls have been expanded well beyond their original limits, the river port continues to grow, and Melburg is once again the mercantile centre of the Anduin Vale."
+building_wonder_melburg_walled_port_desc: "The stone walls have been expanded well beyond their original limits, the river port continues to grow, and Melburg is once again the mercantile centre of the Anduin Vale."
