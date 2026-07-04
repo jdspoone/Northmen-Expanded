@@ -23,3 +23,8 @@ NE_anduin_events.0002.a: "Expand the stone walls and river port of [GetTitleByKe
 NE_anduin_events.0003.t: "Assert Éothéod dominion over the Leofring of Parth Celebrant"
 NE_anduin_events.0003.desc: "We have wrested control of Parth Celebrant from the elves of Lothlorien. Now we can bring our wayward kin the Leofring back into the fold of the greater Éothéod Kingdom!"
 NE_anduin_events.0003.a: "Claim Parth Celebrant for the Éothéod!"
+
+
+NE_anduin_events.0004.t: "Claim dominion over the Rohirrim"
+NE_anduin_events.0004.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
+NE_anduin_events.0004.a: "Assert the Éothéod claim to Calenardhon!"

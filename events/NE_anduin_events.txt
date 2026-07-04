@@ -73,3 +73,23 @@ NE_anduin_events.0003 = {
 		}
 	}
 }
+
+
+NE_anduin_events.0004 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_anduin_events.0004.t
+	desc = NE_anduin_events.0004.desc
+	theme = rohan_theme
+	override_background = { 
+		reference = carrock
+    }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+		
+	option = { 
+		name = NE_anduin_events.0004.a
+	}
+}

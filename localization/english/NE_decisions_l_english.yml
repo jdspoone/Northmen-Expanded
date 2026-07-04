@@ -28,3 +28,9 @@ NE_integrate_parth_celebrant_decision_title: "Integrate the Leofring of Parth Ce
 NE_integrate_parth_celebrant_decision_tooltip: "Integrate the Leofring of Parth Celebrant"
 NE_integrate_parth_celebrant_decision_desc: "Our wayward kin the Leofring must be brought back into the fold of the Éothéod Kingdom."
 NE_integrate_parth_celebrant_decision_confirm: "Claim Parth Celebrant for the Éothéod!"
+
+
+NE_claim_calenardhon_decision_title: "Claim dominion over the Rohirrim"
+NE_claim_calenardhon_decision_tooltip: "Claim dominion over the Rohirrim"
+NE_claim_calenardhon_decision_desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
+NE_claim_calenardhon_decision_confirm: "Declare our claim to Calenardhon!"
