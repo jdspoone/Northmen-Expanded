@@ -11,3 +11,8 @@
 
 # 1.0.3
 - Added decision for Eotheod heritage rulers holding the Eotheod Kingdom to integrate the duchy of Parth Celebrant into the Eotheod Kingdom
+
+# 1.0.4
+- Minor adjustments to bonuses of Framsburg Fortress and Walled Port City of Melburg for balance
+- Fixed description for Walled Port City of Melburg special building
+- Added decision for Eotheod heritage rulers holding both the Eotheod Kingdom and the Anduin Vale Empire to get a pressed claim to the Calenardhon Empire

@@ -1,6 +1,4 @@
-﻿Improve standard layout of decisions, it's kind of chaotic right now...
-
-Great projects for Framsburg/Melburg?
+﻿Great projects for Framsburg/Melburg?
 
 Special cavalry units for holders of the Eothod kingdom, similar to Rohan and the Riders of Rohan
 
@@ -9,8 +7,6 @@ Eothod royal guard unit, available to holders of fully upgraded Framsburg, simil
 Modify decision to claim Gundabad pass so it doesn't require being an indepedent ruler
 
 Decision to restore the Kingdom of Rhovanion as a descendant culture
-
-Decision for holders of the Rohan or Nan Anduin empire titles for claims to the other...
 
 Extend Eothod kingdom decision to allow for addition of final outstanding duchy and removal of rump kingdom
     -subdue the valemen?
@@ -21,6 +17,8 @@ Add decision for rulers of Eothod kingdom to get ability to sail in major rivers
 Expand virtues/sins for Liffrea faith
 
 Add dynasty modifier to Eothod kingdom house similar to what Beorn gets for making the Empire title...
+    -Give ancestral claims on all territory within the anduin vale...
+        -of course this would require the DLC...
 
 Decision to restore Radagast to Rhosgobel
     -via decision if you own the county
