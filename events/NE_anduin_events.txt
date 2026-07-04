@@ -67,10 +67,6 @@ NE_anduin_events.0003 = {
 		
 	option = { 
 		name = NE_anduin_events.0003.a
-
-		title:d_parth_celebrant = { 
-			set_de_jure_liege_title = title:k_eotheod 
-		}
 	}
 }
 

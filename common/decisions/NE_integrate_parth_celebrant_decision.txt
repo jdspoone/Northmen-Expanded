@@ -57,6 +57,10 @@
 
 
 	effect = {
+		title:d_parth_celebrant = { 
+			set_de_jure_liege_title = title:k_eotheod 
+		}
+		
         trigger_event = NE_anduin_events.0003
 	}
 
