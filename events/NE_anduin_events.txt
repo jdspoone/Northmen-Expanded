@@ -17,11 +17,6 @@ NE_anduin_events.0001 = {
 		
 	option = { 
 		name = NE_anduin_events.0001.a
-
-        title:b_framsburg.title_province = {
-            remove_building = wonder_framsburg_03
-            add_special_building = wonder_framsburg_fortress
-        }
 	}
 }
 
@@ -42,11 +37,6 @@ NE_anduin_events.0002 = {
 		
 	option = { 
 		name = NE_anduin_events.0002.a
-
-        title:b_melburg.title_province = {
-            remove_building = wonder_melburg_walls_02
-            add_special_building = wonder_melburg_walled_port
-        }
 	}
 }
 

@@ -23,10 +23,7 @@
 
 
 	is_shown = {
-        OR = {
-            has_title = title:k_eotheod
-            has_title = title:k_anduin_vale
-        }
+		has_title = title:d_carrock_vale
 
 		culture = {
             OR = {
@@ -43,13 +40,18 @@
 
 
 	is_valid = {
+        OR = {
+            has_title = title:k_eotheod
+            has_title = title:k_anduin_vale
+        }
+
 		has_title = title:d_carrock_vale
 
         title:c_melburg.title_province = {
 			has_building = wonder_melburg_walls_02
         }
 
-		prestige_level >= high_prestige_level
+		prestige_level >= very_high_prestige_level
 	}
 
 
@@ -61,6 +63,11 @@
 
 
 	effect = {
+        title:b_melburg.title_province = {
+            remove_building = wonder_melburg_walls_02
+            add_special_building = wonder_melburg_walled_port
+        }
+
         trigger_event = NE_anduin_events.0002
 	}
 

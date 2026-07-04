@@ -23,7 +23,7 @@
 
 
 	is_shown = {
-		has_title = title:k_eotheod
+		has_title = title:d_ronen_in_anduin
 
 		culture = {
 			has_cultural_pillar = heritage_eotheod
@@ -32,18 +32,18 @@
 
 
 	cost = {
-		gold = 1500
+		gold = 2000
 	}
 
 
 	is_valid = {
-		has_title = title:d_ronen_in_anduin
+		has_title = title:k_eotheod
 
         title:b_framsburg.title_province = {
 			has_building = wonder_framsburg_03
         }
 
-		prestige_level >= high_prestige_level
+		prestige_level >= very_high_prestige_level
 	}
 
 
@@ -55,6 +55,11 @@
 
 
 	effect = {
+        title:b_framsburg.title_province = {
+            remove_building = wonder_framsburg_03
+            add_special_building = wonder_framsburg_fortress
+        }
+		
         trigger_event = NE_anduin_events.0001
 	}
 

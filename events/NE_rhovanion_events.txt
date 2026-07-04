@@ -15,10 +15,6 @@ NE_rhovanion_events.0001 = {
 		
 	option = { 
 		name = NE_rhovanion_events.0001.a
-
-        title:b_alcisbaurg.title_province = {
-			add_special_building_slot = wonder_high_hall_alcisbaurg
-		}
 	}
 }
 
@@ -37,9 +33,5 @@ NE_rhovanion_events.0002 = {
 		
 	option = {
 		name = NE_rhovanion_events.0002.a
-
-        title:b_vidusbaurg.title_province = {
-			add_special_building_slot = wonder_golden_hall_vidusbaurg
-		}
 	}
 }

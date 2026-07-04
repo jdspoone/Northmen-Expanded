@@ -21,7 +21,8 @@
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.25
+		monthly_county_control_growth_add = 0.5
+		development_growth_factor = 0.1
 		tax_mult = 0.1
 	}
 
@@ -34,8 +35,9 @@
 	}
 
 	province_modifier = {
-		fort_level = normal_building_fort_level_tier_4
-		garrison_size = 0.5
+		fort_level = normal_building_fort_level_tier_5
+		garrison_size = 0.25
+		supply_limit_mult = 0.2
 		defender_holding_advantage = normal_building_advantage_tier_3
 		stationed_heavy_cavalry_damage_mult = 0.5
 		stationed_light_cavalry_damage_mult = 0.5
@@ -81,14 +83,13 @@ wonder_melburg_walled_port = {
 
 	county_modifier = {
 		hostile_raid_time = 1
-		development_growth_factor = 0.2
+		development_growth_factor = 0.4
 	}
 
 	province_modifier = {
 		fort_level = normal_building_fort_level_tier_3
 		garrison_size = 0.2
-		supply_limit_mult = 0.5
-        tax_mult = 0.5
+        tax_mult = 0.25
 	}
 
 	ai_value = {

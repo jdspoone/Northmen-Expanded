@@ -92,6 +92,10 @@
 
 
 	effect = {
+        title:b_alcisbaurg.title_province = {
+			add_special_building_slot = wonder_high_hall_alcisbaurg
+		}
+		
         trigger_event = NE_rhovanion_events.0001
 	}
 
