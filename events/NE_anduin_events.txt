@@ -26,9 +26,6 @@ NE_anduin_events.0001 = {
 }
 
 
-namespace = NE_anduin_events
-
-
 NE_anduin_events.0002 = { 
 	content_source = realms_dlc
 	type = character_event
