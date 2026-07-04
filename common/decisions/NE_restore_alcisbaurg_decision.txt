@@ -1,18 +1,14 @@
 ﻿NE_restore_alcisbaurg_decision = {
 
 	title = NE_restore_alcisbaurg_decision_title
+	selection_tooltip = NE_restore_alcisbaurg_decision_tooltip
+	desc = NE_restore_alcisbaurg_decision_desc
+	confirm_text = NE_restore_alcisbaurg_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
 
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_rhovanion_01.dds"
-	}
-
-	ai_check_interval_by_tier = {
-		barony = 0
-		county = 0
-		duchy = 0
-		kingdom = 12
-		empire = 12
-		hegemony = 12
 	}
 
 
@@ -24,12 +20,6 @@
 	ai_will_do = {
 		base = 100
 	}
-
-
-	selection_tooltip = NE_restore_alcisbaurg_decision_tooltip
-	desc = NE_restore_alcisbaurg_decision_desc
-	confirm_text = NE_restore_alcisbaurg_decision_confirm
-	decision_group_type = realms_in_exile_minor
 
 
 	is_shown = {
@@ -103,5 +93,15 @@
 
 	effect = {
         trigger_event = NE_rhovanion_events.0001
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 12
+		empire = 12
+		hegemony = 12
 	}
 }

@@ -1,23 +1,25 @@
 ﻿NE_melburg_walled_port_decision = {
 
 	title = NE_melburg_walled_port_decision_title
+	selection_tooltip = NE_melburg_walled_port_decision_tooltip
+	desc = NE_melburg_walled_port_decision_desc
+	confirm_text = NE_melburg_walled_port_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
 
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
 	}
 
+
 	ai_potential = {
 		always = yes
 	}
 
+
 	ai_will_do = {
 		base = 100
 	}
-
-	selection_tooltip = NE_melburg_walled_port_decision_tooltip
-	desc = NE_melburg_walled_port_decision_desc
-	confirm_text = NE_melburg_walled_port_decision_confirm
-	decision_group_type = realms_in_exile_minor
 
 
 	is_shown = {
