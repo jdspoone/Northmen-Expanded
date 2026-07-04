@@ -1,0 +1,70 @@
+﻿NE_claim_parth_celebrant_decision = {
+
+	title = NE_claim_parth_celebrant_decision_title
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+
+	selection_tooltip = NE_claim_parth_celebrant_decision_tooltip
+	desc = NE_claim_parth_celebrant_decision_desc
+	confirm_text = NE_claim_parth_celebrant_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	is_shown = {
+        has_title = title:k_eotheod
+
+		culture = {
+			has_cultural_pillar = heritage_eotheod
+		}
+	}
+
+
+	cost = {
+		prestige = 500
+        piety = 500
+	}
+
+
+	is_valid = {
+        AND = {
+            completely_controls = title:e_anduin_vale
+            completely_controls = title:d_parth_celebrant
+        }
+
+        has_title = title:k_eotheod
+
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+        trigger_event = NE_anduin_events.0003
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 48
+		empire = 36
+		hegemony = 24
+	}
+}

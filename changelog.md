@@ -8,3 +8,6 @@
 # 1.0.2
 - Minor adjustments to bonuses of Framsburg Fortress
 - Added decision for Eotheod or Northron heritage rulers who hold either the Eothod Kingdom or the Anduin Vale Kingdom to further upgrade Melburg
+
+# 1.0.3
+- Added decision for Eotheod heritage rulers holding the Eotheod Kingdom to integrate the duchy of Parth Celebrant into the Eotheod Kingdom

@@ -4,18 +4,19 @@ A simple submod for Realms in Exile adding more decisions, special buildings, an
 
 ## Current Features
 
-### Rhovanirim content:
+### Rhovanirim Content:
 
-- Rhovanirim rulers who have restored the Kingdom of Rhovanion can now rebuild the other ancient capital of Rhovanion
+- Rhovanirim rulers holding the restored Kingdom of Rhovanion can now rebuild the other ancient capital of Rhovanion
 
-### Framling/Leofring content:
+### Framling/Leofring Content:
 
-- Eotheod heritage rulers can further upgrade Framsburg after restoring the Eotheod Kingdom
-- Eotheod heritage rulers can further upgrade Melburg after restoring the Eotheod Kingdom
+- Eotheod heritage rulers holding the Eotheod Kingdom can further upgade Framsburg
+- Eotheod heritage rulers holding the Eotheod Kingdom can further upgrade Melburg
+- Eotheod heritage rulers holding the Eotheod Kingdom completely controlling the Anduin Vale Empire can integrate the duchy of Parth Celebrant into the Eotheod Kingdom
 
-### Woodman/Valeman content
+### Woodman/Valeman Content
 
-- Northron heritage rulers can further upgrade Melburg if they hold the Anduin Vale Kingdom
+- Northron heritage rulers holding the Anduin Vale Kingdom can further upgrade Melburg
 
 ## Dependencies
 - [LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)

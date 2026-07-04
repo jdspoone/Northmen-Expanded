@@ -1,4 +1,6 @@
-﻿Great projects for Framsburg/Melburg?
+﻿Improve standard layout of decisions, it's kind of chaotic right now...
+
+Great projects for Framsburg/Melburg?
 
 Special cavalry units for holders of the Eothod kingdom, similar to Rohan and the Riders of Rohan
 
@@ -19,3 +21,9 @@ Add decision for rulers of Eothod kingdom to get ability to sail in major rivers
 Expand virtues/sins for Liffrea faith
 
 Add dynasty modifier to Eothod kingdom house similar to what Beorn gets for making the Empire title...
+
+Decision to restore Radagast to Rhosgobel
+    -via decision if you own the county
+    -or by special CB? probably the more complicated way of doing it
+
+Special CB available to Northron and Eotheod heritage rulers against easterlings

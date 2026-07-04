@@ -18,3 +18,8 @@ NE_anduin_events.0001.a: "Begin construction of a great fortress at [GetTitleByK
 NE_anduin_events.0002.t: "The Walled Port City of Melburg"
 NE_anduin_events.0002.desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
 NE_anduin_events.0002.a: "Expand the stone walls and river port of [GetTitleByKey('c_melburg').GetNameNoTier]."
+
+
+NE_anduin_events.0003.t: "Assert Éothéod dominion over the Leofring of Parth Celebrant"
+NE_anduin_events.0003.desc: "We have wrested control of Parth Celebrant from the elves of Lothlorien. Now we can bring our wayward kin the Leofring back into the fold of the greater Éothéod Kingdom!"
+NE_anduin_events.0003.a: "Claim Parth Celebrant for the Éothéod!"

@@ -22,3 +22,9 @@ NE_melburg_walled_port_decision_title: "Extend the fortifications of Melburg"
 NE_melburg_walled_port_decision_tooltip: "Extend the fortifications of Melburg"
 NE_melburg_walled_port_decision_desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
 NE_melburg_walled_port_decision_confirm: "Let industry and commerce truly return to Melburg!"
+
+
+NE_claim_parth_celebrant_decision_title: "Integrate the Leofring of Parth Celebrant"
+NE_claim_parth_celebrant_decision_tooltip: "Integrate the Leofring of Parth Celebrant"
+NE_claim_parth_celebrant_decision_desc: "Our wayward kin the Leofring must be brought back into the fold of the Éothéod Kingdom."
+NE_claim_parth_celebrant_decision_confirm: "Claim Parth Celebrant for the Éothéod!"
