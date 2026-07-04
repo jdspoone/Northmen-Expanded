@@ -24,7 +24,7 @@ NE_melburg_walled_port_decision_desc: "The renewed stability my realm has brough
 NE_melburg_walled_port_decision_confirm: "Let industry and commerce truly return to Melburg!"
 
 
-NE_claim_parth_celebrant_decision_title: "Integrate the Leofring of Parth Celebrant"
-NE_claim_parth_celebrant_decision_tooltip: "Integrate the Leofring of Parth Celebrant"
-NE_claim_parth_celebrant_decision_desc: "Our wayward kin the Leofring must be brought back into the fold of the Éothéod Kingdom."
-NE_claim_parth_celebrant_decision_confirm: "Claim Parth Celebrant for the Éothéod!"
+NE_integrate_parth_celebrant_decision_title: "Integrate the Leofring of Parth Celebrant"
+NE_integrate_parth_celebrant_decision_tooltip: "Integrate the Leofring of Parth Celebrant"
+NE_integrate_parth_celebrant_decision_desc: "Our wayward kin the Leofring must be brought back into the fold of the Éothéod Kingdom."
+NE_integrate_parth_celebrant_decision_confirm: "Claim Parth Celebrant for the Éothéod!"

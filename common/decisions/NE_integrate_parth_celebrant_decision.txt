@@ -1,9 +1,9 @@
-﻿NE_claim_parth_celebrant_decision = {
+﻿NE_integrate_parth_celebrant_decision = {
 
-	title = NE_claim_parth_celebrant_decision_title
-	selection_tooltip = NE_claim_parth_celebrant_decision_tooltip
-	desc = NE_claim_parth_celebrant_decision_desc
-	confirm_text = NE_claim_parth_celebrant_decision_confirm
+	title = NE_integrate_parth_celebrant_decision_title
+	selection_tooltip = NE_integrate_parth_celebrant_decision_tooltip
+	desc = NE_integrate_parth_celebrant_decision_desc
+	confirm_text = NE_integrate_parth_celebrant_decision_confirm
 	decision_group_type = realms_in_exile_minor
 
 
