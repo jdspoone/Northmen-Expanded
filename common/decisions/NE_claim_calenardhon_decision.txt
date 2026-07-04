@@ -26,6 +26,10 @@
         has_title = title:k_eotheod
 
         NOT = {
+            has_claim_on = title:e_calenardhon
+        }
+
+        NOT = {
             OR = {
                 has_title = title:k_rohan
                 has_title = title:e_calenardhon
@@ -45,6 +49,7 @@
 
 
 	is_valid = {
+        has_title = title:k_eotheod
         has_title = title:e_anduin_vale
         completely_controls = title:e_anduin_vale
 
