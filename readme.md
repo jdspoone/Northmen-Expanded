@@ -12,9 +12,9 @@ A simple submod for Realms in Exile adding more decisions, special buildings, an
 
 - Eotheod heritage rulers holding the Eotheod Kingdom can further upgade Framsburg
 - Eotheod heritage rulers holding the Eotheod Kingdom can further upgrade Melburg
-- Eotheod hertiage rulers holding the Eotheod Kingdom can integrate the remaining duchies of the Anduin Vale Kingdom, destroying the now landless Anduin Vale Kingdom title
-- Eotheod heritage rulers holding the Eotheod Kingdom and completely controlling the Anduin Vale Empire can integrate the duchy of Parth Celebrant into the Eotheod Kingdom
-- Eotheod heritage rulers holding the Eotheod Kingdom and the Anduin Vale Empire can gain a pressed claim to the Calenardhon Empire
+- Eotheod hertiage rulers holding the Eotheod Kingdom can destroy the rump Anduin Vale Kingdom and integrate its remaining duchies into the Eotheod Kingdom
+- Eotheod heritage rulers holding the Eotheod Kingdom and completely controlling the Anduin Vale Empire can assert dominion over the wayward Leofring, and integrate the duchies of Parth Celebrant and the Undeeps into the Eotheod Kingdom
+- Eotheod heritage rulers holding the Eotheod Kingdom and the Anduin Vale Empire can claim dominion over the Rohirrim, and gain a pressed claim to the Calenardhon Empire
 
 ### Woodman/Valeman Content
 

@@ -25,3 +25,7 @@
 
 # 1.0.6
 - Added decision for Eotheod heritage rulers holding the Eotheod Kingdom to integrate the rump Anduin Vale Kingdom, if that title was not destroyed when the Eotheod Kingdom was created 
+
+# 1.0.7
+- Bug fix: decision to integrate the rump Anduin Vale Kingdom into the Eotheod Kingdom will now be visible as long as the Anduin Vale Kingdom exists, OR if it still has de jure duchies
+- Removed Decision to integrate Parth Celebrant into the Eotheod Kingdom, replacing it with decision to claim dominion over the Leofring and integrate both Parth Celebrant and the Undeeps into the Eotheod Kingdom
