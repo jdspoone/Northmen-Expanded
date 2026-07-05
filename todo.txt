@@ -8,9 +8,6 @@ Modify decision to claim Gundabad pass so it doesn't require being an indepedent
 
 Decision to restore the Kingdom of Rhovanion as a descendant culture
 
-Extend Eothod kingdom decision to allow for addition of final outstanding duchy and removal of rump kingdom
-    -subdue the valemen?
-
 Add decision for rulers of Eothod kingdom to get ability to sail in major rivers, from Gondor?
     -perhaps as a result of holding the walled port city of melburg?
 
@@ -25,3 +22,14 @@ Decision to restore Radagast to Rhosgobel
     -or by special CB? probably the more complicated way of doing it
 
 Special CB available to Northron and Eotheod heritage rulers against easterlings
+
+Special decision to form Anduin Vale Empire as the Eotheod, similar to Beorn and the valemen...
+
+Assert Eotheod dominion over the Leofrings
+    -control duchies of parth celebrant, drownholt, and undeeps, and integrate the into the Eotheod kingdom...
+
+Add special formable kingdom of Leofrings
+    -maybe requires Fey Court faith...
+    -Takes territory from both Anduin Value and Rohan
+
+Add standard formatting to the events files, its kind of a mess right now...

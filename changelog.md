@@ -22,3 +22,6 @@
 - Minor adjustments to requirements for decisions to upgrade Framsburg and Melburg
 - Improved visibility of various decisions and their effects prior to hard requirements being met and decisions being taken
 - Text formatting improvements
+
+# 1.0.6
+- Added decision for Eotheod heritage rulers holding the Eotheod Kingdom to integrate the rump Anduin Vale Kingdom, if that title was not destroyed when the Eotheod Kingdom was created 

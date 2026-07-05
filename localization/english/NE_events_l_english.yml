@@ -28,3 +28,8 @@ NE_anduin_events.0003.a: "Claim Parth Celebrant for the Éothéod!"
 NE_anduin_events.0004.t: "Claim dominion over the Rohirrim"
 NE_anduin_events.0004.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
 NE_anduin_events.0004.a: "Assert the Éothéod claim to Calenardhon!"
+
+
+NE_anduin_events.0005.t: "Integrate the Anduin Vale"
+NE_anduin_events.0005.desc: "While we did not yet control the entirety of the Anduin Vale when we restored the Éothéod Kingdom, I have now rectified that shortcoming. There is no need for a rump Valemen kingdom in the Anduin Vale!"
+NE_anduin_events.0005.a: "Integrate the Anduin Vale!"

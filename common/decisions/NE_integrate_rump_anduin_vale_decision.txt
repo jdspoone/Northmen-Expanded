@@ -1,0 +1,80 @@
+﻿NE_integrate_rump_anduin_vale_decision = {
+
+	title = NE_integrate_rump_anduin_vale_decision_title
+	selection_tooltip = NE_integrate_rump_anduin_vale_decision_tooltip
+	desc = NE_integrate_rump_anduin_vale_decision_desc
+	confirm_text = NE_integrate_rump_anduin_vale_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+
+	ai_potential = {
+		always = yes
+	}
+
+
+	ai_will_do = {
+		base = 100
+	}
+
+
+	is_shown = {
+        has_title = title:k_eotheod
+
+		culture = {
+			has_cultural_pillar = heritage_eotheod
+		}
+
+		exists = title:k_anduin_vale
+	}
+
+
+	cost = {
+		prestige = 1000
+	}
+
+
+	is_valid = {
+        has_title = title:k_eotheod
+        completely_controls = title:e_anduin_vale
+
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+		# Set the de jure liege of every duchy in the Anduin Vale Kingdom to the Eotheod Kingdom instead
+		every_realm_de_jure_duchy = {
+			limit = {
+				kingdom = title:k_anduin_vale
+			}
+			set_de_jure_liege_title = title:k_eotheod
+		}
+
+		# Destroy the now landless Anduin Vale kingdom title
+		destroy_title = title:k_anduin_vale
+
+        trigger_event = NE_anduin_events.0005
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 36
+		empire = 0
+		hegemony = 0
+	}
+}

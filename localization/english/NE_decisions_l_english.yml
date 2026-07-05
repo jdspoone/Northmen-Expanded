@@ -34,3 +34,9 @@ NE_claim_calenardhon_decision_title: "Claim Dominion Over the Rohirrim"
 NE_claim_calenardhon_decision_tooltip: "Claim Dominion over the Rohirrim"
 NE_claim_calenardhon_decision_desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
 NE_claim_calenardhon_decision_confirm: "Declare our claim to Calenardhon!"
+
+
+NE_integrate_rump_anduin_vale_decision_title: "Integrate the Anduin Vale"
+NE_integrate_rump_anduin_vale_decision_tooltip: "Integrate the Anduin Vale"
+NE_integrate_rump_anduin_vale_decision_desc: "While we did not yet control the entirety of the Anduin Vale when we restored the Éothéod Kingdom, I have now rectified that shortcoming. There is no need for a rump Valemen kingdom in the Anduin Vale!"
+NE_integrate_rump_anduin_vale_decision_confirm: "Assert Éothéod over the Anduin Vale!"
