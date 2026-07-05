@@ -25,9 +25,6 @@ Special CB available to Northron and Eotheod heritage rulers against easterlings
 
 Special decision to form Anduin Vale Empire as the Eotheod, similar to Beorn and the valemen...
 
-Assert Eotheod dominion over the Leofrings
-    -control duchies of parth celebrant, drownholt, and undeeps, and integrate the into the Eotheod kingdom...
-
 Add special formable kingdom of Leofrings
     -maybe requires Fey Court faith...
     -Takes territory from both Anduin Value and Rohan

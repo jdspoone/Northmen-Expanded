@@ -1,9 +1,9 @@
-﻿NE_integrate_parth_celebrant_decision = {
+﻿NE_integrate_wayward_leofrings_decision = {
 
-	title = NE_integrate_parth_celebrant_decision_title
-	selection_tooltip = NE_integrate_parth_celebrant_decision_tooltip
-	desc = NE_integrate_parth_celebrant_decision_desc
-	confirm_text = NE_integrate_parth_celebrant_decision_confirm
+	title = NE_integrate_wayward_leofrings_decision_title
+	selection_tooltip = NE_integrate_wayward_leofrings_decision_tooltip
+	desc = NE_integrate_wayward_leofrings_decision_desc
+	confirm_text = NE_integrate_wayward_leofrings_decision_confirm
 	decision_group_type = realms_in_exile_minor
 
 
@@ -25,6 +25,21 @@
 	is_shown = {
         has_title = title:k_eotheod
 
+		# This decision should be visible if the Anduin Vale Kingdom does NOT exist, AND does not have any de jure duchies
+		AND = {
+			NOT = {
+				exists = title:k_anduin_vale
+			}
+
+			NOT = {
+				title:k_anduin_vale = {
+					any_direct_de_jure_vassal_title = { 
+						tier = duke 
+					}
+				}
+			}
+		}
+
 		culture = {
 			has_cultural_pillar = heritage_eotheod
 		}
@@ -38,12 +53,19 @@
 
 
 	is_valid = {
+        has_title = title:k_eotheod
+
         AND = {
             completely_controls = title:e_anduin_vale
             completely_controls = title:d_parth_celebrant
+			completely_controls = title:d_undeeps
         }
 
-        has_title = title:k_eotheod
+		NOT = {
+			faith = faith:faith_fey_court
+			faith = faith:faith_midde_court
+			faith = faith:faith_withered_court
+		}
 
 		prestige_level >= high_prestige_level
 	}
@@ -59,6 +81,10 @@
 	effect = {
 		title:d_parth_celebrant = { 
 			set_de_jure_liege_title = title:k_eotheod 
+		}
+
+		title:d_undeeps = {
+			set_de_jure_liege_title = title:k_eotheod
 		}
 		
         trigger_event = NE_anduin_events.0003
