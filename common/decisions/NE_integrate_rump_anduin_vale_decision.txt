@@ -23,13 +23,22 @@
 
 
 	is_shown = {
-        has_title = title:k_eotheod
+		has_title = title:k_eotheod
 
 		culture = {
 			has_cultural_pillar = heritage_eotheod
 		}
 
-		exists = title:k_anduin_vale
+		# This decision should be visible if the Anduin Vale Kingdom exists, or if it still has de jure duchies
+		OR = {
+			exists = title:k_anduin_vale
+
+			title:k_anduin_vale = {
+				any_direct_de_jure_vassal_title = { 
+					tier = duke 
+				}
+			}
+		}
 	}
 
 
