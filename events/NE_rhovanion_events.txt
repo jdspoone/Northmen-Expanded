@@ -1,6 +1,7 @@
 ﻿namespace = NE_rhovanion_events
 
 
+# Restore the High Hall of Alcisbaurg Decision
 NE_rhovanion_events.0001 = { 
 	content_source = realms_dlc
 	type = character_event
@@ -19,6 +20,7 @@ NE_rhovanion_events.0001 = {
 }
 
 
+# Restore the Golden Hall of Vidusbaurg Decision
 NE_rhovanion_events.0002 = { 
 	content_source = realms_dlc
 	type = character_event
