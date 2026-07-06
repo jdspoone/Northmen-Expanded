@@ -23,6 +23,12 @@
 
 
 	is_shown = {
+		NOT = {
+			title:b_framsburg.title_province = {
+				has_building = wonder_framsburg_fortress
+			}
+		}
+
 		has_title = title:d_ronen_in_anduin
 
 		culture = {

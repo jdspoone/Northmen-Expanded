@@ -23,6 +23,12 @@
 
 
 	is_shown = {
+        NOT = {
+            title:b_melburg.title_province = {
+                has_building = wonder_melburg_walled_port
+            }
+        }
+
 		has_title = title:d_carrock_vale
 
 		culture = {
