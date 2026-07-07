@@ -40,3 +40,9 @@ NE_integrate_rump_anduin_vale_decision_title: "Integrate the Anduin Vale"
 NE_integrate_rump_anduin_vale_decision_tooltip: "Integrate the Anduin Vale"
 NE_integrate_rump_anduin_vale_decision_desc: "While we did not yet control the entirety of the Anduin Vale when we restored the Éothéod Kingdom, I have now rectified that shortcoming. There is no need for a rump Valemen kingdom in the Anduin Vale!"
 NE_integrate_rump_anduin_vale_decision_confirm: "Assert Éothéod over the Anduin Vale!"
+
+
+NE_claim_anduin_vale_empire_title: "Claim the Empire of the Anduin Vale"
+NE_claim_anduin_vale_empire_tooltip: "Claim the Empire of the Anduin Vale"
+NE_claim_anduin_vale_empire_desc: "Having swept aside our competitors for control of the Anduin Vale, I can can now claim the entirety of these beautiful lands for Éothéod!"
+NE_claim_anduin_vale_empire_confirm: "Claim the Empire of the Anduin Vale!"

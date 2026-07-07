@@ -1,0 +1,76 @@
+﻿NE_claim_anduin_vale_empire = {
+
+	title = NE_claim_anduin_vale_empire_title
+	selection_tooltip = NE_claim_anduin_vale_empire_tooltip
+	desc = NE_claim_anduin_vale_empire_desc
+	confirm_text = NE_claim_anduin_vale_empire_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+
+	ai_potential = {
+		always = yes
+	}
+
+
+	ai_will_do = {
+		base = 100
+	}
+
+
+	is_shown = {
+        has_title = title:k_eotheod
+
+        highest_held_title_tier <= tier_kingdom
+
+		culture = {
+			has_cultural_pillar = heritage_eotheod
+		}
+	}
+
+
+	cost = {
+        gold = 300
+		prestige = 1500
+	}
+
+
+	is_valid = {
+        has_title = title:k_eotheod
+
+		completely_controls_title = title:e_anduin_vale
+
+		prestige_level >= very_high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+		get_title = title:e_anduin_vale
+		hidden_effect = {
+			set_primary_title_to = title:e_anduin_vale
+		}
+		
+        trigger_event = NE_anduin_events.0006
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 60
+		empire = 0
+		hegemony = 0
+	}
+}
