@@ -6,19 +6,24 @@ A simple submod for Realms in Exile adding more decisions, special buildings, an
 
 ### Rhovanirim Content:
 
-- Rhovanirim rulers holding the restored Kingdom of Rhovanion can now rebuild the other ancient capital of Rhovanion
+- Rulers of the restored Kingdom of Rhovanion can now rebuild the other ancient capital as well
 
-### Framling/Leofring Content:
+### Framling Content:
 
-- Eotheod heritage rulers holding the Eotheod Kingdom can further upgade Framsburg
-- Eotheod heritage rulers holding the Eotheod Kingdom can further upgrade Melburg
-- Eotheod hertiage rulers holding the Eotheod Kingdom can destroy the rump Anduin Vale Kingdom and integrate its remaining duchies into the Eotheod Kingdom
-- Eotheod heritage rulers holding the Eotheod Kingdom and completely controlling the Anduin Vale Empire can assert dominion over the wayward Leofring, and integrate the duchies of Parth Celebrant and the Undeeps into the Eotheod Kingdom
-- Eotheod heritage rulers holding the Eotheod Kingdom and the Anduin Vale Empire can claim dominion over the Rohirrim, and gain a pressed claim to the Calenardhon Empire
+- Rulers of the Eotheod Kingdom can further upgade Framsburg
+- Rulers of the Eotheod Kingdom can further upgrade Melburg
+- Rulers of Eotheod Kingdom can destroy the rump Anduin Vale Kingdom and integrate its remaining duchies into the Eotheod Kingdom
+- Rulers of the Eotheod Kingdom can claim the Empire of the Anduin Vale via decision
+- Rulers of the Eotheod Kingdom and the Anduin Vale Empire can assert dominion over the wayward Leofring, and integrate the duchies of Parth Celebrant and the Undeeps into the Eotheod Kingdom
+- After integrating the Leofring, rulers of the Eotheod Kingdom and the Anduin Vale Empire can claim dominion over the Rohirrim, and gain a pressed claim to the Calenardhon Empire
+
+### Leofring Content:
+
+- Coming soon!
 
 ### Woodman/Valeman Content
 
-- Northron heritage rulers holding the Anduin Vale Kingdom can further upgrade Melburg
+- Rulers of the Anduin Vale Kingdom can further upgrade Melburg
 
 ## Dependencies
 - [LotR: Realms in Exile](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)

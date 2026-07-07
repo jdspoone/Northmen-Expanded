@@ -29,3 +29,10 @@
 # 1.0.7
 - Bug fix: decision to integrate the rump Anduin Vale Kingdom into the Eotheod Kingdom will now be visible as long as the Anduin Vale Kingdom exists, OR if it still has de jure duchies
 - Removed Decision to integrate Parth Celebrant into the Eotheod Kingdom, replacing it with decision to claim dominion over the Leofring and integrate both Parth Celebrant and the Undeeps into the Eotheod Kingdom
+
+# 1.0.8
+- Added decision for Eotheod heritage rulers of the Eotheod Kingdom to claim the Empire of the Anduin Vale
+- Change Leofring integration decision to require holding the Empire of the Anduin Vale
+- Change Calenardhob claim decision to require first integrating the Leofring
+- Bug fix: prevent decisions to upgrade Framsburg and Melbug from being visible after the decisions have been taken
+- Bug fix: decision to integrate rump Anduin Value Kingdom should now available while it still has de jure duchies
