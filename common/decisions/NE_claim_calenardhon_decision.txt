@@ -25,6 +25,11 @@
 	is_shown = {
         has_title = title:k_eotheod
 
+        is_target_in_global_variable_list = {
+            name = unavailable_unique_decisions
+            target = flag:NE_integrate_leofrings_decision
+        }
+
         NOT = {
             has_claim_on = title:e_calenardhon
         }
@@ -51,7 +56,7 @@
 	is_valid = {
         has_title = title:k_eotheod
         has_title = title:e_anduin_vale
-        completely_controls = title:e_anduin_vale
+		completely_controls_region = middleearth_west_rhovanion_anduin
 
 		prestige_level >= max_prestige_level
         piety_level >= very_high_piety_level
