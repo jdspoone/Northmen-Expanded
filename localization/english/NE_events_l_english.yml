@@ -21,8 +21,8 @@ NE_anduin_events.0002.a: "Expand the stone walls and river port of [GetTitleByKe
 
 
 NE_anduin_events.0003.t: "Assert Éothéod dominion over the Leofring"
-NE_anduin_events.0003.desc: "No longer shall the descendants of Leofr be ruled over by the Lady of the Wood or the darkness that haunts Dol Guldur! I shall bring them back into the fold of the Éothéod Kingdom"
-NE_anduin_events.0003.a: "Integrate the Wayward Leofring!"
+NE_anduin_events.0003.desc: "No longer shall the descendants of Leofr be ruled over by the Lady of the Wood or the darkness that haunts Dol Guldur! I shall bring them back into the fold of the Éothéod!"
+NE_anduin_events.0003.a: "Integrate the Leofring into the Éothéod Kingdom!"
 
 
 NE_anduin_events.0004.t: "Claim dominion over the Rohirrim"
