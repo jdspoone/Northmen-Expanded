@@ -1,0 +1,86 @@
+﻿NE_form_leofring_kingdom_decision = {
+
+	title = NE_form_leofring_kingdom_decision_title
+	selection_tooltip = NE_form_leofring_kingdom_decision_tooltip
+	desc = NE_form_leofring_kingdom_decision_desc
+	confirm_text = NE_form_leofring_kingdom_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+
+	ai_potential = {
+		always = yes
+	}
+
+
+	ai_will_do = {
+		base = 100
+	}
+
+
+	is_shown = {
+        culture = culture:leofring
+	}
+
+
+	cost = {
+		prestige = 500
+	}
+
+
+	is_valid = {
+
+        AND = {
+            completely_controls = title:d_parth_celebrant
+            completely_controls = title:d_drownholt
+            completely_controls = title:d_undeeps
+        }
+        
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+		# Create the Leofring Kingdom and make it the primary title
+		get_title = title:k_leofring
+		hidden_effect = {
+			set_primary_title_to = title:k_leofring
+		}
+
+		# Integrate Drownholt, Parth Celebrant, and the Undeeps within the Leofring Kingdom as well
+		title:d_drownholt = { 
+			set_de_jure_liege_title = title:k_leofring 
+		}
+
+		title:d_parth_celebrant = { 
+			set_de_jure_liege_title = title:k_leofring 
+		}
+
+		title:d_undeeps = {
+			set_de_jure_liege_title = title:k_leofring
+		}
+
+        trigger_event = NE_anduin_events.0007
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 36
+		kingdom = 0
+		empire = 0
+		hegemony = 0
+	}
+}

@@ -124,3 +124,37 @@ NE_anduin_events.0006 = {
 		name = NE_anduin_events.0006.a
 	}
 }
+
+
+# Form the Leofring Kingdom
+NE_anduin_events.0007 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_anduin_events.0007.t
+	desc = NE_anduin_events.0007.desc
+	theme = rohan_theme
+	override_background = { 
+		reference = carrock
+    }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+	
+	# The Leofring Kingdom remains a part of the Anduin Vale Empire
+	option = { 
+		title:k_leofring = { set_de_jure_liege_title = title:e_anduin_vale }
+		name = NE_anduin_events.0007.a
+	}
+	# The Leofring Kingdom becomes a part of the Laurelindorenan Empire
+	option = { 
+		title:k_leofring = { set_de_jure_liege_title = title:e_laurelindorenan }
+		name = NE_anduin_events.0007.b
+	}
+	# The Leofring Kingdom becomes a part of the Calenardhon
+	option = { 
+		title:k_leofring = { set_de_jure_liege_title = title:e_calenardhon }
+		name = NE_anduin_events.0007.c
+	}
+
+}
