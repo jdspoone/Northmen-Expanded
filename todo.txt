@@ -23,10 +23,10 @@ Decision to restore Radagast to Rhosgobel
 
 Special CB available to Northron and Eotheod heritage rulers against easterlings
 
-Special decision to form Anduin Vale Empire as the Eotheod, similar to Beorn and the valemen...
-
 Add special formable kingdom of Leofrings
     -maybe requires Fey Court faith...
     -Takes territory from both Anduin Value and Rohan
 
 Add standard formatting to the events files, its kind of a mess right now...
+
+Rulers of Eotheod Kingdom can recruit Framlingas Warriors - Heavy Cavalry

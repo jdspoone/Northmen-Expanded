@@ -36,3 +36,9 @@
 - Change Calenardhob claim decision to require first integrating the Leofring
 - Bug fix: prevent decisions to upgrade Framsburg and Melbug from being visible after the decisions have been taken
 - Bug fix: decision to integrate rump Anduin Value Kingdom should now available while it still has de jure duchies
+
+# 1.0.9
+- Bug fix: Forming Anduin Vale Empire now actually requires completely controlling the title region
+- Added dynasty modifier rewards for forming the Anduin Vale Empire as the ruler of the Eotheod Kingdom
+- Added county development requirement for decision to upgrade Melburg
+- Internal restructuring
