@@ -42,7 +42,7 @@
 	is_valid = {
         has_title = title:k_eotheod
 
-		completely_controls_title = title:e_anduin_vale
+        completely_controls = title:e_anduin_vale
 
 		prestige_level >= very_high_prestige_level
 	}
