@@ -57,6 +57,10 @@
 			has_building = wonder_melburg_walls_02
         }
 
+        title:c_melburg = {
+            development_level >= 20
+        }
+
 		prestige_level >= very_high_prestige_level
 	}
 
