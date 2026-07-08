@@ -61,6 +61,11 @@
 			set_primary_title_to = title:e_anduin_vale
 		}
 		
+		root.dynasty = {
+			add_dynasty_modifier = NE_heirs_of_the_eotheod
+			add_dynasty_prestige = 500
+		}
+
         trigger_event = NE_anduin_events.0006
 	}
 
