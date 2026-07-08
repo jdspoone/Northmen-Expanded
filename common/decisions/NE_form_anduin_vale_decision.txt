@@ -1,9 +1,9 @@
-﻿NE_claim_anduin_vale_empire = {
+﻿NE_form_anduin_vale_decision = {
 
-	title = NE_claim_anduin_vale_empire_title
-	selection_tooltip = NE_claim_anduin_vale_empire_tooltip
-	desc = NE_claim_anduin_vale_empire_desc
-	confirm_text = NE_claim_anduin_vale_empire_confirm
+	title = NE_form_anduin_vale_decision_title
+	selection_tooltip = NE_form_anduin_vale_decision_tooltip
+	desc = NE_form_anduin_vale_decision_desc
+	confirm_text = NE_form_anduin_vale_decision_confirm
 	decision_group_type = realms_in_exile_minor
 
 
