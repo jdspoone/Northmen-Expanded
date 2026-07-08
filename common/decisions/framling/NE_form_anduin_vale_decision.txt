@@ -66,7 +66,7 @@
 			add_dynasty_prestige = 500
 		}
 
-        trigger_event = NE_anduin_events.0006
+        trigger_event = NE_anduin_events.0004
 	}
 
 

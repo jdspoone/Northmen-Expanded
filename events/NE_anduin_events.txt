@@ -42,7 +42,7 @@ NE_anduin_events.0002 = {
 }
 
 
-# Integrate the Wayward Leofring Decision
+# Integrate the rump Anduin Vale Decision
 NE_anduin_events.0003 = { 
 	content_source = realms_dlc
 	type = character_event
@@ -62,7 +62,9 @@ NE_anduin_events.0003 = {
 	}
 }
 
-# Claim Dominion over the Rohirrim Decision
+
+
+# Form the Empire of the Anduin Vale
 NE_anduin_events.0004 = { 
 	content_source = realms_dlc
 	type = character_event
@@ -83,7 +85,7 @@ NE_anduin_events.0004 = {
 }
 
 
-# Integrate the rump Anduin Vale Decision
+# Integrate the Wayward Leofring Decision
 NE_anduin_events.0005 = { 
 	content_source = realms_dlc
 	type = character_event
@@ -103,8 +105,7 @@ NE_anduin_events.0005 = {
 	}
 }
 
-
-# Claim the Empire of the Anduin Vale
+# Claim Dominion over the Rohirrim Decision
 NE_anduin_events.0006 = { 
 	content_source = realms_dlc
 	type = character_event

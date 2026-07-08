@@ -73,7 +73,7 @@
 	effect = {
         add_pressed_claim = title:e_calenardhon
 
-        trigger_event = NE_anduin_events.0004
+        trigger_event = NE_anduin_events.0006
 	}
 
 

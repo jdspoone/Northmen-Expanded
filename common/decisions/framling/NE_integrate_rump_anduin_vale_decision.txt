@@ -69,7 +69,7 @@
 		# Destroy the now landless Anduin Vale kingdom title
 		destroy_title = title:k_anduin_vale
 
-        trigger_event = NE_anduin_events.0005
+        trigger_event = NE_anduin_events.0003
 	}
 
 

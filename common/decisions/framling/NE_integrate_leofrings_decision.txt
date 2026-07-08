@@ -68,7 +68,7 @@
 			set_de_jure_liege_title = title:k_eotheod
 		}
 
-        trigger_event = NE_anduin_events.0003
+        trigger_event = NE_anduin_events.0005
 
 		add_to_global_variable_list = {
 			name = unavailable_unique_decisions
