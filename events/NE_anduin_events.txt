@@ -143,18 +143,7 @@ NE_anduin_events.0007 = {
 	
 	# The Leofring Kingdom remains a part of the Anduin Vale Empire
 	option = { 
-		title:k_leofring = { set_de_jure_liege_title = title:e_anduin_vale }
 		name = NE_anduin_events.0007.a
-	}
-	# The Leofring Kingdom becomes a part of the Laurelindorenan Empire
-	option = { 
-		title:k_leofring = { set_de_jure_liege_title = title:e_laurelindorenan }
-		name = NE_anduin_events.0007.b
-	}
-	# The Leofring Kingdom becomes a part of the Calenardhon
-	option = { 
-		title:k_leofring = { set_de_jure_liege_title = title:e_calenardhon }
-		name = NE_anduin_events.0007.c
 	}
 
 }

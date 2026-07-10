@@ -58,6 +58,11 @@
 			set_primary_title_to = title:k_leofring
 		}
 
+		# The Anduin Value Empire is the de jure liege of the new Leofring Kingdom
+		title:k_leofring = { 
+			set_de_jure_liege_title = title:e_anduin_vale
+		}
+
 		# Integrate Drownholt, Parth Celebrant, and the Undeeps within the Leofring Kingdom as well
 		title:d_drownholt = { 
 			set_de_jure_liege_title = title:k_leofring 
