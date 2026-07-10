@@ -23,6 +23,7 @@
 
 
 	is_shown = {
+		# Available to holders of the Eotheod Kingdom and the Anduin Vale Empire
         has_title = title:k_eotheod
 		has_title = title:e_anduin_vale
 
@@ -30,6 +31,7 @@
 			has_cultural_pillar = heritage_eotheod
 		}
 
+		# Make sure that the associated global flag has not already been set
 		NOR = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -46,6 +48,7 @@
 
 
 	is_valid = {
+		# Completely control the Anduin Vale region, plus the duchies of Parth Celebrant and the Undeeps
 		completely_controls_region = middleearth_west_rhovanion_anduin
 
 		prestige_level >= high_prestige_level
@@ -60,6 +63,7 @@
 
 
 	effect = {
+		# Integrate Parth Celebrant and the Undeeps into the Eotheod Kingdom
 		title:d_parth_celebrant = { 
 			set_de_jure_liege_title = title:k_eotheod 
 		}

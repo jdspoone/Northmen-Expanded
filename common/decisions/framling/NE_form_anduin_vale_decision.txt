@@ -23,8 +23,10 @@
 
 
 	is_shown = {
+		# This decision should only be available to characters holding the Eotheod Kingdom
         has_title = title:k_eotheod
 
+		# And who do not hold a different Empire title
         highest_held_title_tier <= tier_kingdom
 
 		culture = {
@@ -40,8 +42,8 @@
 
 
 	is_valid = {
+		# The character must hold the Eotheod Kingdom and completely control the Anduin Vale
         has_title = title:k_eotheod
-
         completely_controls = title:e_anduin_vale
 
 		prestige_level >= very_high_prestige_level
@@ -61,6 +63,7 @@
 			set_primary_title_to = title:e_anduin_vale
 		}
 		
+		# Give the character's dynasty the Heirs of the Eotheod dynasty modifier
 		root.dynasty = {
 			add_dynasty_modifier = NE_heirs_of_the_eotheod
 			add_dynasty_prestige = 500

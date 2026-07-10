@@ -23,6 +23,7 @@
 
 
 	is_shown = {
+		# This should only be shown if Framsburg does not already have the Framsburg Fortress special building
 		NOT = {
 			title:b_framsburg.title_province = {
 				has_building = wonder_framsburg_fortress

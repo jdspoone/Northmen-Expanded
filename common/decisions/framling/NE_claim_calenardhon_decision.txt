@@ -25,6 +25,7 @@
 	is_shown = {
         has_title = title:k_eotheod
 
+		# This decision should only be available after having integrated the Leofrings
         is_target_in_global_variable_list = {
             name = unavailable_unique_decisions
             target = flag:NE_integrate_leofrings_decision
@@ -54,8 +55,11 @@
 
 
 	is_valid = {
-        has_title = title:k_eotheod
+        # The character must control both the Eotheod Kingdom and the Anduin Vale Empire
+		has_title = title:k_eotheod
         has_title = title:e_anduin_vale
+
+		# And control the entire Anduin Vale region, with the addition of the Leofring duchies
 		completely_controls_region = middleearth_west_rhovanion_anduin
 
 		prestige_level >= max_prestige_level
@@ -71,6 +75,7 @@
 
 
 	effect = {
+		# Receive a pressed claim to the Calendarhon Empire
         add_pressed_claim = title:e_calenardhon
 
         trigger_event = NE_anduin_events.0006

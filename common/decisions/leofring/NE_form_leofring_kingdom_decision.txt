@@ -23,6 +23,7 @@
 
 
 	is_shown = {
+		# This decision should only be available to Leofring rulers
         culture = culture:leofring
 	}
 
@@ -33,7 +34,6 @@
 
 
 	is_valid = {
-
         AND = {
             completely_controls = title:d_parth_celebrant
             completely_controls = title:d_drownholt
