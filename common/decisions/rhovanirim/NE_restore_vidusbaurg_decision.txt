@@ -42,6 +42,8 @@
 
 
 	is_valid = {
+        has_title = title:k_rhovanion
+
 		OR = {
 			has_title = title:c_east_bight
 			any_vassal = {
