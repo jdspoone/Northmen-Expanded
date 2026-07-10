@@ -58,7 +58,6 @@
 						has_cultural_tradition = tradition_a_people_reforged
 						has_cultural_tradition = tradition_the_people_of_the_plains
 					}
-					
 				}
 			}
 		}
@@ -74,7 +73,7 @@
 			has_building = wonder_golden_hall_vidusbaurg
         }
 
-		prestige_level >= high_prestige_level
+		prestige_level >= very_high_prestige_level
 	}
 
 

@@ -74,7 +74,7 @@
 			has_building = wonder_high_hall_alcisbaurg					
         }
 
-		prestige_level >= high_prestige_level
+		prestige_level >= very_high_prestige_level
 	}
 
 
