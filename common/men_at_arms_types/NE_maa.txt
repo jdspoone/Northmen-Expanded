@@ -75,7 +75,7 @@ eotheod_royal_guard = {
 	}
 	
 	ai_quality = { value = @cultural_maa_extra_ai_score }
-	icon = eotheod_royal_guard
+	icon = rhovanion_royal_guard
 }
 
 
