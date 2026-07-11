@@ -1,8 +1,4 @@
-﻿Special cavalry units for holders of the Eothod kingdom, similar to Rohan and the Riders of Rohan
-    -will require overriding the associated cultural tradition, which is painful...
-    -perhaps add a innovation?
-
-Modify decision to claim Gundabad pass so it doesn't require being an indepedent ruler
+﻿Modify decision to claim Gundabad pass so it doesn't require being an indepedent ruler
 
 Decision to restore the Kingdom of Rhovanion as a descendant culture
     -Either return the Rhovanirim to their ancestral lands, or claim the kingdom for your own culture?

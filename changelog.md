@@ -42,3 +42,10 @@
 - Added dynasty modifier rewards for forming the Anduin Vale Empire as the ruler of the Eotheod Kingdom
 - Added county development requirement for decision to upgrade Melburg
 - Internal restructuring
+
+# 1.0.10
+- Added decision to form new Leofring Kingdom as a Leofring ruler in the lower Anduin Vale
+- Framsburg Fortress now enables recruitment of new Eotheod Royal Guard Spearmen MaA
+- Rulers of the Eotheod Kingdom can now recruit Framlingas Heavy Cavalry MaA
+- Tightened requirements for decisions to restore Rhovanion capitals
+- Corrections and improvements to various flavour text
