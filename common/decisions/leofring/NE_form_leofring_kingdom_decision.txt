@@ -76,7 +76,7 @@
 			set_de_jure_liege_title = title:k_leofring
 		}
 
-        trigger_event = NE_anduin_events.0007
+        trigger_event = NE_leofring_events.0001
 	}
 
 

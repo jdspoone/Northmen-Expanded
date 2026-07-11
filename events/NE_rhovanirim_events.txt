@@ -1,12 +1,12 @@
-﻿namespace = NE_rhovanion_events
+﻿namespace = NE_rhovanirim_events
 
 
 # Restore the High Hall of Alcisbaurg Decision
-NE_rhovanion_events.0001 = { 
+NE_rhovanirim_events.0001 = { 
 	content_source = realms_dlc
 	type = character_event
-	title = NE_rhovanion_events.0001.t
-	desc = NE_rhovanion_events.0001.desc
+	title = NE_rhovanirim_events.0001.t
+	desc = NE_rhovanirim_events.0001.desc
 	theme = rohan_theme
 	override_background = { reference = plains }
 	left_portrait = {
@@ -15,17 +15,17 @@ NE_rhovanion_events.0001 = {
 	}
 		
 	option = { 
-		name = NE_rhovanion_events.0001.a
+		name = NE_rhovanirim_events.0001.a
 	}
 }
 
 
 # Restore the Golden Hall of Vidusbaurg Decision
-NE_rhovanion_events.0002 = { 
+NE_rhovanirim_events.0002 = { 
 	content_source = realms_dlc
 	type = character_event
-	title = NE_rhovanion_events.0002.t
-	desc = NE_rhovanion_events.0002.desc
+	title = NE_rhovanirim_events.0002.t
+	desc = NE_rhovanirim_events.0002.desc
 	theme = rohan_theme
 	override_background = { reference = plains }
 	left_portrait = {
@@ -34,6 +34,6 @@ NE_rhovanion_events.0002 = {
 	}
 		
 	option = {
-		name = NE_rhovanion_events.0002.a
+		name = NE_rhovanirim_events.0002.a
 	}
 }

@@ -78,7 +78,7 @@
             add_special_building = wonder_melburg_walled_port
         }
 
-        trigger_event = NE_anduin_events.0002
+        trigger_event = NE_framling_events.0002
 	}
 
 

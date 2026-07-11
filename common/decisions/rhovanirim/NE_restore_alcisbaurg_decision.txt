@@ -97,7 +97,7 @@
 			add_special_building_slot = wonder_high_hall_alcisbaurg
 		}
 		
-        trigger_event = NE_rhovanion_events.0001
+        trigger_event = NE_rhovanirim_events.0001
 	}
 
 

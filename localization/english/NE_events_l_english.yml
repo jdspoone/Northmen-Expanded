@@ -1,45 +1,45 @@
 ﻿l_english:
 
-NE_rhovanion_events.0001.t: "The Restoration of Alcisbaurg"
-NE_rhovanion_events.0001.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the Golden Hall of Vidusbaurg. Why should we not restore the kingdom's other ancient capital?"
-NE_rhovanion_events.0001.a: "Let us rebuild the High Hall at [GetTitleByKey('c_alcisbaurg').GetNameNoTier]."
+NE_rhovanirim_events.0001.t: "The Restoration of Alcisbaurg"
+NE_rhovanirim_events.0001.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the Golden Hall of Vidusbaurg. Why should we not restore the kingdom's other ancient capital?"
+NE_rhovanirim_events.0001.a: "Let us rebuild the High Hall at [GetTitleByKey('c_alcisbaurg').GetNameNoTier]."
 
 
-NE_rhovanion_events.0002.t: "The Restoration of Vidusbaurg"
-NE_rhovanion_events.0002.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the High Hall of Alcisbaurg. Why should we not restore the kingdom's other ancient capital?"
-NE_rhovanion_events.0002.a: "[GetTitleByKey('c_east_bight').GetNameNoTier], birthplace of Vidugavia, shall be restored."
+NE_rhovanirim_events.0002.t: "The Restoration of Vidusbaurg"
+NE_rhovanirim_events.0002.desc: "We have reclaimed the [rhovanion_kingdom|E] and with it the High Hall of Alcisbaurg. Why should we not restore the kingdom's other ancient capital?"
+NE_rhovanirim_events.0002.a: "[GetTitleByKey('c_east_bight').GetNameNoTier], birthplace of Vidugavia, shall be restored."
 
 
-NE_anduin_events.0001.t: "The Great Fortress of Framsburg"
-NE_anduin_events.0001.desc: "We have restored the Éothéod Kingdom to it's rightful place in the Anduin Vale. Now let us fortify the capital at Framsburg further to ensure the Kingdom's continued survival."
-NE_anduin_events.0001.a: "Begin construction of a great fortress at [GetTitleByKey('c_framsburg').GetNameNoTier]."
+NE_framling_events.0001.t: "The Great Fortress of Framsburg"
+NE_framling_events.0001.desc: "We have restored the Éothéod Kingdom to it's rightful place in the Anduin Vale. Now let us fortify the capital at Framsburg further to ensure the Kingdom's continued survival."
+NE_framling_events.0001.a: "Begin construction of a great fortress at [GetTitleByKey('c_framsburg').GetNameNoTier]."
 
 
-NE_anduin_events.0002.t: "The Walled Port City of Melburg"
-NE_anduin_events.0002.desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
-NE_anduin_events.0002.a: "Expand the stone walls and river port of [GetTitleByKey('c_melburg').GetNameNoTier]."
+NE_framling_events.0002.t: "The Walled Port City of Melburg"
+NE_framling_events.0002.desc: "The renewed stability my realm has brought to the Anduin Vale allows us to further expand the fortifcations and river port of Melburg."
+NE_framling_events.0002.a: "Expand the stone walls and river port of [GetTitleByKey('c_melburg').GetNameNoTier]."
 
 
-NE_anduin_events.0003.t: "Integrate the Anduin Vale"
-NE_anduin_events.0003.desc: "While we did not yet control the entirety of the Anduin Vale when we restored the Éothéod Kingdom, I have now rectified that shortcoming. There is no need for a rump Valemen kingdom in the Anduin Vale!"
-NE_anduin_events.0003.a: "Integrate the Anduin Vale!"
+NE_framling_events.0003.t: "Integrate the Anduin Vale"
+NE_framling_events.0003.desc: "While we did not yet control the entirety of the Anduin Vale when we restored the Éothéod Kingdom, I have now rectified that shortcoming. There is no need for a rump Valemen kingdom in the Anduin Vale!"
+NE_framling_events.0003.a: "Integrate the Anduin Vale!"
 
 
-NE_anduin_events.0004.t: "Éothéod Dominion over the Anduin Vale!"
-NE_anduin_events.0004.desc: "Having swept aside our competitors for control of the Anduin Vale, I can can now claim the entirety of these beautiful lands for Éothéod!"
-NE_anduin_events.0004.a: "Claim the Anduin Vale for the Éothéod!"
+NE_framling_events.0004.t: "Éothéod Dominion over the Anduin Vale!"
+NE_framling_events.0004.desc: "Having swept aside our competitors for control of the Anduin Vale, I can can now claim the entirety of these beautiful lands for Éothéod!"
+NE_framling_events.0004.a: "Claim the Anduin Vale for the Éothéod!"
 
 
-NE_anduin_events.0005.t: "Assert Éothéod dominion over the Leofring"
-NE_anduin_events.0005.desc: "No longer shall the descendants of Leofr be ruled over by the Lady of the Wood or the darkness that haunts Dol Guldur! I shall bring them back into the fold of the Éothéod!"
-NE_anduin_events.0005.a: "Integrate the Leofring into the Éothéod Kingdom!"
+NE_framling_events.0005.t: "Assert Éothéod dominion over the Leofring"
+NE_framling_events.0005.desc: "No longer shall the descendants of Leofr be ruled over by the Lady of the Wood or the darkness that haunts Dol Guldur! I shall bring them back into the fold of the Éothéod!"
+NE_framling_events.0005.a: "Integrate the Leofring into the Éothéod Kingdom!"
 
 
-NE_anduin_events.0006.t: "Claim dominion over the Rohirrim"
-NE_anduin_events.0006.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
-NE_anduin_events.0006.a: "Assert the Éothéod claim to Calenardhon!"
+NE_framling_events.0006.t: "Claim dominion over the Rohirrim"
+NE_framling_events.0006.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
+NE_framling_events.0006.a: "Assert the Éothéod claim to Calenardhon!"
 
 
-NE_anduin_events.0007.t: "Form the Leofring Kingdom"
-NE_anduin_events.0007.desc: "Our ancestor and namesake Leofr may not have claimed a kingdom in his time, but the Leofring people deserve a realm of our own!"
-NE_anduin_events.0007.a: "The Leofring Kingdom is established!"
+NE_leofring_events.0001.t: "Form the Leofring Kingdom"
+NE_leofring_events.0001.desc: "Our ancestor and namesake Leofr may not have claimed a kingdom in his time, but the Leofring people deserve a realm of our own!"
+NE_leofring_events.0001.a: "The Leofring Kingdom is established!"

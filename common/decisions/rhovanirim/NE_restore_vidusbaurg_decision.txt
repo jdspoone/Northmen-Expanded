@@ -98,7 +98,7 @@
 			add_special_building_slot = wonder_golden_hall_vidusbaurg
 		}
 		
-        trigger_event = NE_rhovanion_events.0002
+        trigger_event = NE_rhovanirim_events.0002
 	}
 
 

@@ -67,7 +67,7 @@
             add_special_building = wonder_framsburg_fortress
         }
 		
-        trigger_event = NE_anduin_events.0001
+        trigger_event = NE_framling_events.0001
 	}
 
 
