@@ -1,0 +1,79 @@
+﻿# standard costs
+@maa_buy_cost = 150
+@maa_low_maintenance_cost = 1.0
+@maa_high_maintenance_cost = 5.0
+@cultural_maa_extra_ai_score = 60 # Equivalent to having 6 extra regiments beyond what the code scoring would indicate (see NEGATIVE_SCORE_PER_EXISTING_REGIMENT)
+
+# Must be synced between files with the values located at "# Provisions Costs #".
+@provisions_cost_infantry_cheap = 3
+@provisions_cost_infantry_moderate = 7
+@provisions_cost_infantry_expensive = 12
+@provisions_cost_infantry_bankrupting = 15
+
+@provisions_cost_cavalry_cheap = 7
+@provisions_cost_cavalry_moderate = 15
+@provisions_cost_cavalry_expensive = 21
+@provisions_cost_cavalry_bankrupting = 30
+
+@provisions_cost_special_cheap = 6
+@provisions_cost_special_moderate = 12
+@provisions_cost_special_expensive = 18
+@provisions_cost_special_bankrupting = 24
+
+
+eotheod_royal_guard = {
+
+	# Prevent orcs from accessing this MaA
+    access_through_subject = { 
+        lotr_orc_can_recruit_from_subject = no 
+    } 
+
+	can_recruit = {
+		# Requires Eotheod heritage, holding the Eotheod Kingdom or de jure liege or higher title, and directly holding Framsburg Fortress
+        AND = {
+			culture ?= { 
+                has_cultural_pillar = heritage_eotheod
+            }
+			OR = {
+				has_primary_title = title:k_eotheod
+				has_primary_title = title:e_anduin_vale
+                has_primary_title = title:h_rhovanion
+			}
+            any_directly_owned_province = {
+                has_building_or_higher = wonder_framsburg_fortress
+            }
+		}
+	}
+	type = pikemen
+
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 0.33 }
+	high_maintenance_cost = { gold = 1 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	stack = 100	
+	damage = 30
+	toughness = 34
+	pursuit = 0
+	screen = 8
+
+	counters = {
+		heavy_infantry = 1
+		light_cavalry = 1
+		heavy_cavalry = 1
+	}
+
+	terrain_bonus = {
+		mountains = { damage = 11 toughness = 9 }
+		desert_mountains = { damage = 11 toughness = 9 }
+		hills = { damage = 16 toughness = 13 }
+	}
+
+	winter_bonus = {
+        normal_winter = { toughness = 6 screen = 6 }
+        harsh_winter = { toughness = 6 screen = 6 }
+	}
+	
+	ai_quality = { value = @cultural_maa_extra_ai_score }
+	icon = eotheod_royal_guard
+}

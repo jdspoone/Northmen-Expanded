@@ -7,6 +7,12 @@
 
 	flag = fully_upgraded
 	construction_time = very_slow_construction_time
+
+	effect_desc = {
+		desc = unlocks_building_desc
+		desc = unlocks_eotheod_royal_guard_desc
+	}
+	
 	cost_gold = 1000
 	can_construct = {
 		scope:holder ?= {
