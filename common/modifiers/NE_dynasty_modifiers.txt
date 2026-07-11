@@ -1,5 +1,5 @@
-﻿NE_heirs_of_the_eotheod = { 
-	icon = prestige_positive
+﻿NE_heirs_of_the_eotheod = {
+	icon = legitimacy_positive
 	monthly_prestige = 0.5
 	vassal_opinion = 10
 	domain_limit = 1
