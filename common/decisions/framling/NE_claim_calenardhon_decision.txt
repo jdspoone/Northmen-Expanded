@@ -75,7 +75,7 @@
 
 
 	effect = {
-		# Receive a pressed claim to the Calendarhon Empire
+		# Receive a pressed claim to the Calenardhon Empire
         add_pressed_claim = title:e_calenardhon
 
         trigger_event = NE_framling_events.0006

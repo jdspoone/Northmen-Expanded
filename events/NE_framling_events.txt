@@ -123,4 +123,10 @@ NE_framling_events.0006 = {
 	option = { 
 		name = NE_framling_events.0006.a
 	}
+	option = { 
+		# Also gain a pressed claim to the Kingdom of Rohan
+        add_pressed_claim = title:k_rohan
+
+		name = NE_framling_events.0006.b
+	}
 }

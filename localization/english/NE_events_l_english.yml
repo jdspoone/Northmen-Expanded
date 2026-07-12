@@ -37,7 +37,8 @@ NE_framling_events.0005.a: "Integrate the Leofring into the Éothéod Kingdom!"
 
 NE_framling_events.0006.t: "Claim dominion over the Rohirrim"
 NE_framling_events.0006.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
-NE_framling_events.0006.a: "Assert the Éothéod claim to Calenardhon!"
+NE_framling_events.0006.a: "Claim Éothéod dominion over the sons of Eorl!"
+NE_framling_events.0006.b: "Assert the Éothéod claim to the Riddermark itself!"
 
 
 NE_leofring_events.0001.t: "Form the Leofring Kingdom"
