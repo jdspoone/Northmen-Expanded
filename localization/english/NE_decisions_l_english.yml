@@ -47,7 +47,14 @@ NE_form_anduin_vale_decision_tooltip: "Claim the Empire of the Anduin Vale"
 NE_form_anduin_vale_decision_desc: "Having swept aside our competitors for control of the Anduin Vale, I can can now claim the entirety of these beautiful lands for Éothéod!"
 NE_form_anduin_vale_decision_confirm: "Claim the Empire of the Anduin Vale!"
 
+
 NE_form_leofring_kingdom_decision_title: "Establish the Leofring Kingdom"
 NE_form_leofring_kingdom_decision_tooltip: "Establish the Leofring Kingdom"
 NE_form_leofring_kingdom_decision_desc: "Our ancestor and namesake Leofr may not have claimed a kingdom in his time, but the Leofring people deserve a realm of our own!"
 NE_form_leofring_kingdom_decision_confirm: "Establish the Leofring Kingdom"
+
+
+NE_upgrade_beorns_hall_decision_title: "Upgrade Beorn's Hall"
+NE_upgrade_beorns_hall_decision_tooltip: "Upgrade Beorn's Hall"
+NE_upgrade_beorns_hall_decision_desc: "Upgrade Beorn's Hall"
+NE_upgrade_beorns_hall_decision_confirm: "Upgrade Beorn's Hall"

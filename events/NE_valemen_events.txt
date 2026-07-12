@@ -1,0 +1,20 @@
+﻿namespace = NE_valemen_events
+
+
+# Upgrade Beorns Hall Decision
+NE_valemen_events.0001 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_valemen_events.0001.t
+	desc = NE_valemen_events.0001.desc
+	theme = rohan_theme
+	override_background = { reference = carrock }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+		
+	option = { 
+		name = NE_valemen_events.0001.a
+	}
+}

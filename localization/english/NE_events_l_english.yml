@@ -33,6 +33,7 @@ NE_framling_events.0004.a: "Claim the Anduin Vale for the Éothéod!"
 NE_framling_events.0005.t: "Assert Éothéod dominion over the Leofring"
 NE_framling_events.0005.desc: "No longer shall the descendants of Leofr be ruled over by the Lady of the Wood or the darkness that haunts Dol Guldur! I shall bring them back into the fold of the Éothéod!"
 NE_framling_events.0005.a: "Integrate the Leofring into the Éothéod Kingdom!"
+NE_framling_events.0005.b: "Perhaps the Leofring deserve a realm of their own, beholden to the Éothéod Kingdom of course!"
 
 
 NE_framling_events.0006.t: "Claim dominion over the Rohirrim"
@@ -44,3 +45,8 @@ NE_framling_events.0006.b: "Assert the Éothéod claim to the Riddermark itself!
 NE_leofring_events.0001.t: "Form the Leofring Kingdom"
 NE_leofring_events.0001.desc: "Our ancestor and namesake Leofr may not have claimed a kingdom in his time, but the Leofring people deserve a realm of our own!"
 NE_leofring_events.0001.a: "The Leofring Kingdom is established!"
+
+
+NE_valemen_events.0001.t: "Upgrade Beorn's Hall (Working title)"
+NE_valemen_events.0001.desc: "Adequate flavour text pending..."
+NE_valemen_events.0001.a: "Upgrade Beorn's Hall!"

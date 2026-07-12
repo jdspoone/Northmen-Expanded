@@ -1,0 +1,92 @@
+﻿# Please be aware this will interfere with the Dol Guldur event chain
+
+NE_upgrade_beorns_hall_decision = {
+
+	title = NE_upgrade_beorns_hall_decision_title
+	selection_tooltip = NE_upgrade_beorns_hall_decision_tooltip
+	desc = NE_upgrade_beorns_hall_decision_desc
+	confirm_text = NE_upgrade_beorns_hall_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_shire_01.dds"
+	}
+
+
+	ai_potential = {
+		always = yes
+	}
+
+
+	ai_will_do = {
+		base = 100
+	}
+
+
+	is_shown = {
+		# Available to Woodmen, Valemen, or descendant cultures
+		OR = {
+			culture = culture:valemen
+			culture = culture:woodmen
+			AND = {
+				culture = {
+					AND = {
+						has_cultural_pillar = heritage_northron
+						OR = {
+							any_parent_culture_or_above = { this = culture:valemen }
+							any_parent_culture_or_above = { this = culture:woodmen }
+						}
+					}
+				}
+			}
+		}
+
+		# Beorn's Hall must exist, sorry Long Winter start date...
+		title:b_beornsele.title_province = {
+			has_building = wonder_beorns_hall
+		}
+	}
+
+
+	cost = {
+		gold = 2000
+	}
+
+
+	is_valid = {
+		# Available to holder of the Anduin Vale Kingdom
+		has_title = title:k_anduin_vale
+
+		# The ruler's culture must have the Battlements innovation
+		culture = {
+			has_innovation = innovation_battlements
+		}
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+		# Replace the default Beorns Hall with an upgrade Beorns Fortress
+		title:b_beornsele.title_province = {
+			remove_building = wonder_beorns_hall
+			add_special_building = wonder_beorns_hall_02
+		}
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 48
+		empire = 36
+		hegemony = 24
+	}
+}
