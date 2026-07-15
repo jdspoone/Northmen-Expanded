@@ -211,9 +211,9 @@ skinchanger_warriors = {
         light_cavalry = 1
 	}
 
-    buy_cost = { gold = 400, piety = 200 }
-    low_maintenance_cost = { gold = 0.7, piety = 0.35 }
-    high_maintenance_cost = { gold = 2, piety = 1 }
+    buy_cost = { gold = 400 }
+    low_maintenance_cost = { gold = 0.7 }
+    high_maintenance_cost = { gold = 2 }
     provision_cost = @provisions_cost_special_bankrupting
 	
 
