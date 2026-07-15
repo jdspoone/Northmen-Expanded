@@ -73,7 +73,7 @@ NE_upgrade_beorns_hall_decision = {
 
 
 	effect = {
-		# Replace the default Beorns Hall with an upgrade Beorns Fortress
+		# Upgrade Beorns Hall into Beorn's Fortress
 		title:b_beornsele.title_province = {
 			remove_building = wonder_beorns_hall
 			add_special_building = wonder_beorns_hall_02

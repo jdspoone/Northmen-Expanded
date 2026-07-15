@@ -125,13 +125,18 @@ wonder_beorns_hall_02 = {
 	}
 
 	county_modifier = {
-
+		monthly_county_control_growth_add = 0.5
+		development_growth_factor = 0.1
+		tax_mult = 0.1
 	}
 
 	max_garrison = good_building_max_garrison_tier_4
 
 	character_modifier = {
-
+        monthly_prestige = 0.5
+		powerful_vassal_opinion = 5
+		knight_limit = 3
+		knight_effectiveness_mult = 0.25
 	}
 
 	province_modifier = {
