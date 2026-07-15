@@ -1,4 +1,4 @@
-﻿wonder_framsburg_fortress = { 
+﻿wonder_framsburg_04 = { 
 	type_icon = "icon_structure_visby_ringmur.dds"
 	asset = {
 		type = pdxmesh
@@ -59,7 +59,7 @@
 }
 
 
-wonder_melburg_walled_port = {
+wonder_melburg_walls_03 = {
 	construction_time = very_slow_construction_time
 	flag = fully_upgraded
 	type_icon = "icon_structure_walls_of_benin.dds"

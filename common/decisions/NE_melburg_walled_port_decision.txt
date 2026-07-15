@@ -23,13 +23,19 @@
 
 
 	is_shown = {
+		# Don't show the decision if we have already upgraded Melburg
         NOT = {
             title:b_melburg.title_province = {
-                has_building = wonder_melburg_walled_port
+                has_building = wonder_melburg_walls_03
             }
         }
 
-		has_title = title:d_carrock_vale
+		OR = {
+			has_title = title:d_carrock_vale
+			any_vassal = {
+				has_title = title:d_carrock_vale
+			}
+		}
 
 		culture = {
             OR = {
@@ -51,7 +57,12 @@
             has_title = title:k_anduin_vale
         }
 
-		has_title = title:d_carrock_vale
+		OR = {
+			has_title = title:d_carrock_vale
+			any_vassal = {
+				has_title = title:d_carrock_vale
+			}
+		}
 
         title:c_melburg.title_province = {
 			has_building = wonder_melburg_walls_02
@@ -75,7 +86,7 @@
 	effect = {
         title:b_melburg.title_province = {
             remove_building = wonder_melburg_walls_02
-            add_special_building = wonder_melburg_walled_port
+            add_special_building = wonder_melburg_walls_03
         }
 
         trigger_event = NE_framling_events.0002

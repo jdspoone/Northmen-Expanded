@@ -40,7 +40,7 @@ eotheod_royal_guard = {
                 has_primary_title = title:h_rhovanion
 			}
             any_directly_owned_province = {
-                has_building_or_higher = wonder_framsburg_fortress
+                has_building_or_higher = wonder_framsburg_04
             }
 		}
 	}

@@ -1,0 +1,111 @@
+﻿#
+# Deprecated special buildings - left in place for time being for sake of compatibility
+#
+
+wonder_framsburg_fortress = { 
+	type_icon = "icon_structure_visby_ringmur.dds"
+	asset = {
+		type = pdxmesh
+		name = "wonder_framburg_mesh"
+	}
+
+	flag = fully_upgraded
+	construction_time = very_slow_construction_time
+
+	effect_desc = {
+		desc = unlocks_building_desc
+		desc = unlocks_eotheod_royal_guard_desc
+	}
+	
+	cost_gold = 1000
+	can_construct = {
+		scope:holder ?= {
+			culture = {
+				has_innovation = innovation_battlements
+			}
+			OR = {
+				culture = { has_cultural_pillar = heritage_northron }
+				culture = { has_cultural_pillar = heritage_eotheod }
+			}
+		}
+	}
+
+	county_modifier = {
+		monthly_county_control_growth_add = 0.5
+		development_growth_factor = 0.1
+		tax_mult = 0.1
+	}
+
+	max_garrison = good_building_max_garrison_tier_4
+
+	character_modifier = {
+		powerful_vassal_opinion = 5
+		knight_limit = 3
+		knight_effectiveness_mult = 0.25
+	}
+
+	province_modifier = {
+		fort_level = normal_building_fort_level_tier_5
+		garrison_size = 0.25
+		supply_limit_mult = 0.2
+		defender_holding_advantage = normal_building_advantage_tier_3
+		stationed_heavy_cavalry_damage_mult = 0.5
+		stationed_light_cavalry_damage_mult = 0.5
+		stationed_archer_cavalry_damage_mult = 0.5
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+	flag = travel_point_of_interest_martial
+}
+
+
+wonder_melburg_walled_port = {
+	construction_time = very_slow_construction_time
+	flag = fully_upgraded
+	type_icon = "icon_structure_walls_of_benin.dds"
+
+	construction_time = slow_construction_time
+
+	effect_desc = {
+		desc = sailing_activity_cost_discount_major_desc
+	}
+	
+	cost_gold = 3000
+	can_construct = {
+		scope:holder ?= {
+			culture = {
+				has_innovation = innovation_hoardings
+			}
+			OR = {
+				culture = { has_cultural_pillar = heritage_northron }
+				culture = { has_cultural_pillar = heritage_eotheod }
+			}
+		}
+	}
+
+	character_modifier = {
+        monthly_prestige = 0.5
+	}
+
+	county_modifier = {
+		hostile_raid_time = 1
+		development_growth_factor = 0.4
+	}
+
+	province_modifier = {
+		fort_level = normal_building_fort_level_tier_3
+		garrison_size = 0.2
+        tax_mult = 0.25
+	}
+
+	ai_value = {
+		base = 100
+	}
+
+	type = special
+	flag = travel_point_of_interest_stewardship
+}
