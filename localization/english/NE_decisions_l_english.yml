@@ -48,7 +48,7 @@ NE_form_leofring_kingdom_decision_desc: "Our ancestor and namesake Leofr may not
 NE_form_leofring_kingdom_decision_confirm: "Establish the Leofring Kingdom"
 
 
-NE_upgrade_beorns_hall_decision_title: "Upgrade Beorn's Hall"
-NE_upgrade_beorns_hall_decision_tooltip: "Upgrade Beorn's Hall"
-NE_upgrade_beorns_hall_decision_desc: "Upgrade Beorn's Hall"
-NE_upgrade_beorns_hall_decision_confirm: "Upgrade Beorn's Hall"
+NE_upgrade_beorns_hall_decision_title: "Fortify Beorn's Hall"
+NE_upgrade_beorns_hall_decision_tooltip: "Fortify Beorn's Hall"
+NE_upgrade_beorns_hall_decision_desc: "Having claimed the Kingdom of the Anduin Vale, Beorn's Hall must be fortified for the benefit of the realm!"
+NE_upgrade_beorns_hall_decision_confirm: "Fortify Beorn's Hall"

@@ -42,6 +42,6 @@ NE_leofring_events.0001.desc: "Our ancestor and namesake Leofr may not have clai
 NE_leofring_events.0001.a: "The Leofring Kingdom is established!"
 
 
-NE_valemen_events.0001.t: "Upgrade Beorn's Hall (Working title)"
-NE_valemen_events.0001.desc: "Adequate flavour text pending..."
-NE_valemen_events.0001.a: "Upgrade Beorn's Hall!"
+NE_valemen_events.0001.t: "Beorn's Fortress"
+NE_valemen_events.0001.desc: "Having claimed the Kingdom of the Anduin Vale, Beorn's Hall must be fortified for the benefit of the realm!"
+NE_valemen_events.0001.a: "Expand Beorn's Hall!"
