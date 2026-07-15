@@ -100,8 +100,38 @@ NE_framling_events.0005 = {
 		animation = marshal
 	}
 		
+	# Integrate Parth Celebrant and the Undeeps directly into the Eotheod Kingdom
 	option = { 
+		title:d_parth_celebrant = { 
+			set_de_jure_liege_title = title:k_eotheod 
+		}
+
+		title:d_undeeps = {
+			set_de_jure_liege_title = title:k_eotheod
+		}
+
 		name = NE_framling_events.0005.a
+	}
+	# Create a Leofring Kingdom within the Anduin Vale composed of Drownholt, Parth Celebrant, and the Undeeps
+	option = {
+		get_title = title:k_leofring
+		title:k_leofring = { 
+			set_de_jure_liege_title = title:e_anduin_vale
+		}
+
+		title:d_drownholt = { 
+			set_de_jure_liege_title = title:k_leofring 
+		}
+
+		title:d_parth_celebrant = { 
+			set_de_jure_liege_title = title:k_leofring 
+		}
+
+		title:d_undeeps = {
+			set_de_jure_liege_title = title:k_leofring
+		}
+		
+		name = NE_framling_events.0005.b
 	}
 }
 

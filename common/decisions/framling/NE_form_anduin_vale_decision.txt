@@ -26,11 +26,17 @@
 		# This decision should only be available to characters holding the Eotheod Kingdom
         has_title = title:k_eotheod
 
+		culture = {
+			has_cultural_pillar = heritage_eotheod
+		}
+
 		# And who do not hold a different Empire title
         highest_held_title_tier <= tier_kingdom
 
-		culture = {
-			has_cultural_pillar = heritage_eotheod
+		# This decision should only be available after integrating the Leofring
+		is_target_in_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:NE_integrate_leofrings_decision
 		}
 	}
 
@@ -42,9 +48,9 @@
 
 
 	is_valid = {
-		# The character must hold the Eotheod Kingdom and completely control the Anduin Vale
+		# The character must hold the Eotheod Kingdom and completely control the Vales Anduin region
         has_title = title:k_eotheod
-        completely_controls = title:e_anduin_vale
+		completely_controls_region = middleearth_west_rhovanion_anduin
 
 		prestige_level >= very_high_prestige_level
 	}

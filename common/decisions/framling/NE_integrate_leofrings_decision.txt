@@ -23,13 +23,15 @@
 
 
 	is_shown = {
-		# Available to holders of the Eotheod Kingdom and the Anduin Vale Empire
+		# Available to holders of the Eotheod Kingdom
         has_title = title:k_eotheod
-		has_title = title:e_anduin_vale
 
 		culture = {
 			has_cultural_pillar = heritage_eotheod
 		}
+
+		# It is unfortunately not possible to create Kingdom levels titles if you hold an Empire level title
+        highest_held_title_tier <= tier_kingdom
 
 		# Make sure that the associated global flag has not already been set
 		NOR = {
@@ -63,15 +65,6 @@
 
 
 	effect = {
-		# Integrate Parth Celebrant and the Undeeps into the Eotheod Kingdom
-		title:d_parth_celebrant = { 
-			set_de_jure_liege_title = title:k_eotheod 
-		}
-
-		title:d_undeeps = {
-			set_de_jure_liege_title = title:k_eotheod
-		}
-
         trigger_event = NE_framling_events.0005
 
 		add_to_global_variable_list = {
