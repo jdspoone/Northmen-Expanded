@@ -78,6 +78,8 @@ NE_upgrade_beorns_hall_decision = {
 			remove_building = wonder_beorns_hall
 			add_special_building = wonder_beorns_hall_02
 		}
+
+        trigger_event = NE_valemen_events.0001
 	}
 
 
