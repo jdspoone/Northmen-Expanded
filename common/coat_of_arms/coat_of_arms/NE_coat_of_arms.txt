@@ -1,5 +1,4 @@
 ﻿k_leofring = {
-	custom=yes
 	pattern="pattern_moria_01.dds"
 	color1=green_light
 	color2=black
