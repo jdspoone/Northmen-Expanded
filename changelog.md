@@ -49,3 +49,9 @@
 - Rulers of the Eotheod Kingdom can now recruit Framlingas Heavy Cavalry MaA
 - Tightened requirements for decisions to restore Rhovanion capitals
 - Corrections and improvements to various flavour text
+
+# 1.1.0
+- Combined decisions to integrate the Leofring and claim the Anduin Vale Empire Title
+- Added options to either integrate Leofring directly into the Eotheod Kingdom, or create a vassal Leofring Kingdom within the Anduin Vale
+- Added decision for Valemen/Woodmen rulers of the Anduin Vale Kingdom to upgrade Beorn's Hall into a proper fortress
+- Valemen and Woodmen rulers with the Skinchanger trait can now recruit a new Skingchanger monster-type MaA unit

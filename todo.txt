@@ -1,4 +1,11 @@
-﻿Modify decision to claim Gundabad pass so it doesn't require being an indepedent ruler
+﻿When integrating the Leofring, establishing the Leofring Kingdom should
+    -convert all territory in the Kingdom to Leofring culture
+    -dramatically increase Leofring cultural acceptance
+    -potentially grant Kingdom to some member of the Leofring dynasty, if it still exists...
+
+Extend decision to claim dominion over the Rohirrim with multiple options
+    -by default, just get claim to the Empire title and leave the Eorling in control of the Riddermark
+    -or claim both the empire and the kingdom title, at the cost of a level of devotion
 
 Decision to restore the Kingdom of Rhovanion as a descendant culture
     -Either return the Rhovanirim to their ancestral lands, or claim the kingdom for your own culture?
@@ -13,14 +20,12 @@ Decision to restore Radagast to Rhosgobel
 Special CB available to Northron and Eotheod heritage rulers against easterlings
 
 Leofring Kingdom stuff
-    -build custom coat of arms in game, and then export into mod somehow...
-    -choose between de jure empire
-    -special building in Drownholt, the hall of the fae?
-        -Perhaps the hall of the fae should be in Parth Celebrant...
+    -choose between de jure empire?
     -decision to integrate the remainder of the Brownlands
-
-Create custom graphics for Eotheod Royal Guard MaA
-    -currently just re-using the Rhovanion Royal Guard gfx...
+    -Leofr's Hall in Drownholt
+        -Similar to Framsburg
+    -Hall of the Fae in Parth Celebrant
+        -improve relations with Galadriel? More social/diplomatic boost
 
 Continue to improve fully upgraded Framsburg and Melburg
     -balance
@@ -29,4 +34,14 @@ Continue to improve fully upgraded Framsburg and Melburg
 Improve Heirs of the Eothod dynasty modifier
     -currently just a copy of the one for Beorn...
 
-What is a reasonable Great Project for the Northmen generally, and the Eotheod Kingdom specifically?
+Allow re-united Eotheod rulers (of non-Framling origin) to restore the Eotheod Kingdom as well
+    -will need to resolve the whole can't create a Kingdom title if I already have a kingdom title issue...
+
+Improve naming, bonuses, and flavor text for Beorn's Hall upgrade decision
+    -ongoing, will need feedback...
+
+Skinchanger warriors MaA
+    -improve stat balancing
+    -icons and images
+    -flavor text
+    -require special decision to unlock recruitment?
