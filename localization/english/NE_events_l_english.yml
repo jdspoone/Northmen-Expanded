@@ -26,20 +26,15 @@ NE_framling_events.0003.a: "Integrate the Anduin Vale!"
 
 
 NE_framling_events.0004.t: "Éothéod Dominion over the Anduin Vale!"
-NE_framling_events.0004.desc: "Having swept aside our competitors for control of the Anduin Vale, I can can now claim the entirety of these beautiful lands for Éothéod!"
-NE_framling_events.0004.a: "Claim the Anduin Vale for the Éothéod!"
+NE_framling_events.0004.desc: "No longer shall the descendants of Leofr be ruled by the Lady of the Wood or the darkness that haunts Dol Guldur! I will forge an empire within the Anduin Vale, and bring my wayward kin back into the fold!"
+NE_framling_events.0004.a: "Integrate the Leofring directly into the Éothéod Kingdom!"
+NE_framling_events.0004.b: "Perhaps the Leofring deserve a realm of their own?"
 
 
-NE_framling_events.0005.t: "Assert Éothéod dominion over the Leofring"
-NE_framling_events.0005.desc: "No longer shall the descendants of Leofr be ruled over by the Lady of the Wood or the darkness that haunts Dol Guldur! I shall bring them back into the fold of the Éothéod!"
-NE_framling_events.0005.a: "Integrate the Leofring into the Éothéod Kingdom!"
-NE_framling_events.0005.b: "Perhaps the Leofring deserve a realm of their own, beholden to the Éothéod Kingdom of course!"
-
-
-NE_framling_events.0006.t: "Claim dominion over the Rohirrim"
-NE_framling_events.0006.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
-NE_framling_events.0006.a: "Claim Éothéod dominion over the sons of Eorl!"
-NE_framling_events.0006.b: "Assert the Éothéod claim to the Riddermark itself!"
+NE_framling_events.0005.t: "Claim dominion over the Rohirrim"
+NE_framling_events.0005.desc: "Eorl's descendants may have forgotten their ancestors in the Vale, but we have not forgotten them!  I will remind the Rohirrim of their obligations to the Éothéod!"
+NE_framling_events.0005.a: "Claim Éothéod dominion over the sons of Eorl!"
+NE_framling_events.0005.b: "Assert the Éothéod claim to the Riddermark itself!"
 
 
 NE_leofring_events.0001.t: "Form the Leofring Kingdom"

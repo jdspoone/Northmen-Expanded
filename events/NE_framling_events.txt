@@ -63,34 +63,12 @@ NE_framling_events.0003 = {
 }
 
 
-
-# Form the Empire of the Anduin Vale
+# Claim the Anduin Vale Decision
 NE_framling_events.0004 = { 
 	content_source = realms_dlc
 	type = character_event
 	title = NE_framling_events.0004.t
 	desc = NE_framling_events.0004.desc
-	theme = rohan_theme
-	override_background = { 
-		reference = carrock
-    }
-	left_portrait = {
-		character = root
-		animation = marshal
-	}
-		
-	option = { 
-		name = NE_framling_events.0004.a
-	}
-}
-
-
-# Integrate the Wayward Leofring Decision
-NE_framling_events.0005 = { 
-	content_source = realms_dlc
-	type = character_event
-	title = NE_framling_events.0005.t
-	desc = NE_framling_events.0005.desc
 	theme = rohan_theme
 	override_background = { 
 		reference = carrock
@@ -110,7 +88,13 @@ NE_framling_events.0005 = {
 			set_de_jure_liege_title = title:k_eotheod
 		}
 
-		name = NE_framling_events.0005.a
+		# Get the Anduin Vale Empire Title
+		get_title = title:e_anduin_vale
+		hidden_effect = {
+			set_primary_title_to = title:e_anduin_vale
+		}
+
+		name = NE_framling_events.0004.a
 	}
 	# Create a Leofring Kingdom within the Anduin Vale composed of Drownholt, Parth Celebrant, and the Undeeps
 	option = {
@@ -130,17 +114,23 @@ NE_framling_events.0005 = {
 		title:d_undeeps = {
 			set_de_jure_liege_title = title:k_leofring
 		}
-		
-		name = NE_framling_events.0005.b
+
+		# Get the Anduin Vale Empire Title
+		get_title = title:e_anduin_vale
+		hidden_effect = {
+			set_primary_title_to = title:e_anduin_vale
+		}
+
+		name = NE_framling_events.0004.b
 	}
 }
 
 # Claim Dominion over the Rohirrim Decision
-NE_framling_events.0006 = { 
+NE_framling_events.0005 = { 
 	content_source = realms_dlc
 	type = character_event
-	title = NE_framling_events.0006.t
-	desc = NE_framling_events.0006.desc
+	title = NE_framling_events.0005.t
+	desc = NE_framling_events.0005.desc
 	theme = rohan_theme
 	override_background = { 
 		reference = carrock
@@ -151,12 +141,12 @@ NE_framling_events.0006 = {
 	}
 		
 	option = { 
-		name = NE_framling_events.0006.a
+		name = NE_framling_events.0005.a
 	}
 	option = { 
 		# Also gain a pressed claim to the Kingdom of Rohan
         add_pressed_claim = title:k_rohan
 
-		name = NE_framling_events.0006.b
+		name = NE_framling_events.0005.b
 	}
 }

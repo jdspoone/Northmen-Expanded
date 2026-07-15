@@ -1,9 +1,9 @@
-﻿NE_integrate_leofrings_decision = {
+﻿NE_claim_the_vale_decision = {
 
-	title = NE_integrate_leofrings_decision_title
-	selection_tooltip = NE_integrate_leofrings_decision_tooltip
-	desc = NE_integrate_leofrings_decision_desc
-	confirm_text = NE_integrate_leofrings_decision_confirm
+	title = NE_claim_the_vale_decision_title
+	selection_tooltip = NE_claim_the_vale_decision_tooltip
+	desc = NE_claim_the_vale_decision_desc
+	confirm_text = NE_claim_the_vale_decision_confirm
 	decision_group_type = realms_in_exile_minor
 
 
@@ -37,14 +37,15 @@
 		NOR = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
-				target = flag:NE_integrate_leofrings_decision
+				target = flag:NE_claim_the_vale_decision
 			}
 		}
 	}
 
 
 	cost = {
-		prestige = 750
+		gold = 300
+		prestige = 1500
         piety = 750
 	}
 
@@ -65,11 +66,17 @@
 
 
 	effect = {
-        trigger_event = NE_framling_events.0005
+		# Give the character's dynasty the Heirs of the Eotheod dynasty modifier
+		root.dynasty = {
+			add_dynasty_modifier = NE_heirs_of_the_eotheod
+			add_dynasty_prestige = 500
+		}
+
+        trigger_event = NE_framling_events.0004
 
 		add_to_global_variable_list = {
 			name = unavailable_unique_decisions
-			target = flag:NE_integrate_leofrings_decision
+			target = flag:NE_claim_the_vale_decision
 		}
 	}
 

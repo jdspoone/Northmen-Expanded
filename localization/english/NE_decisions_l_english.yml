@@ -24,10 +24,10 @@ NE_melburg_walled_port_decision_desc: "The renewed stability my realm has brough
 NE_melburg_walled_port_decision_confirm: "Let industry and commerce truly return to Melburg!"
 
 
-NE_integrate_leofrings_decision_title: "Integrate the Leofring"
-NE_integrate_leofrings_decision_tooltip: "Integrate the Leofring"
-NE_integrate_leofrings_decision_desc: "Our wayward kin the Leofring must be brought back into the fold of the Éothéod Kingdom."
-NE_integrate_leofrings_decision_confirm: "Integrate the Leofring!"
+NE_claim_the_vale_decision_title: "Claim the Anduin Vale"
+NE_claim_the_vale_decision_tooltip: "Claim the Anduin Vale"
+NE_claim_the_vale_decision_desc: "Having swept aside our competitors for control of the Anduin Vale, I can now bring our wayward kin the Leofring back into the fold, and forge an Empire for the resurgent Éothéod!"
+NE_claim_the_vale_decision_confirm: "Claim the Anduin Vale!"
 
 
 NE_claim_calenardhon_decision_title: "Claim Dominion Over the Rohirrim"
@@ -40,12 +40,6 @@ NE_integrate_rump_anduin_vale_decision_title: "Integrate the Anduin Vale"
 NE_integrate_rump_anduin_vale_decision_tooltip: "Integrate the Anduin Vale"
 NE_integrate_rump_anduin_vale_decision_desc: "While we did not yet control the entirety of the Anduin Vale when we restored the Éothéod Kingdom, I have now rectified that shortcoming. There is no need for a rump Valemen kingdom in the Anduin Vale!"
 NE_integrate_rump_anduin_vale_decision_confirm: "Assert Éothéod over the Anduin Vale!"
-
-
-NE_form_anduin_vale_decision_title: "Claim the Empire of the Anduin Vale"
-NE_form_anduin_vale_decision_tooltip: "Claim the Empire of the Anduin Vale"
-NE_form_anduin_vale_decision_desc: "Having swept aside our competitors for control of the Anduin Vale, I can can now claim the entirety of these beautiful lands for Éothéod!"
-NE_form_anduin_vale_decision_confirm: "Claim the Empire of the Anduin Vale!"
 
 
 NE_form_leofring_kingdom_decision_title: "Establish the Leofring Kingdom"
