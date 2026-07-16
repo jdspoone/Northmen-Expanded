@@ -53,7 +53,7 @@
 
 	effect = {
 		# Create the Leofring Kingdom and make it the primary title
-		NE_form_leofring_kingdom_decision = yes
+		NE_create_leofring_kingdom = yes
 		get_title = title:k_leofring
 		hidden_effect = {
 			set_primary_title_to = title:k_leofring
