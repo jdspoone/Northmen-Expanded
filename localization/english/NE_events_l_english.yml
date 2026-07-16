@@ -44,7 +44,7 @@ NE_leofring_events.0001.a: "The Leofring Kingdom is established!"
 
 NE_leofring_events.0002.t: "Seize the Brownlands"
 NE_leofring_events.0002.desc: "Our ancestors ruled the plains to our east, but the destruction of the [rhovanion_kingdom|E] has left the Brownlands desolate and empty. I shall claim these lands for the Leofring!"
-NE_leofring_events.0003.a: "Seize the Brownlands!"
+NE_leofring_events.0002.a: "Seize the Brownlands!"
 
 
 NE_valemen_events.0001.t: "Beorn's Fortress"
