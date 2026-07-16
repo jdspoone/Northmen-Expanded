@@ -153,3 +153,138 @@ wonder_beorns_hall_02 = {
 	type = special
 	flag = travel_point_of_interest_martial
 }
+
+
+wonder_leofrs_hall_01 = {
+	type_icon = "icon_wonder_edoras.dds"
+	effect_desc = feast_cost_discount_max_desc
+
+	construction_time = slow_construction_time
+	cost_prestige = expensive_building_tier_1_cost
+	cost_gold = expensive_building_tier_1_cost
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 01 }
+		culture = {
+			has_innovation = innovation_motte
+			has_innovation = innovation_plenary_assemblies
+		}
+	}
+
+	levy = normal_building_levy_tier_1
+
+	character_modifier = {
+		monthly_piety_gain_per_knight_add = 0.05
+		knight_effectiveness_mult = 0.1
+		monthly_prestige = 0.5
+	}
+	province_modifier = {
+		supply_limit_mult = 0.1
+		monthly_income = 0.2
+		fort_level = normal_building_fort_level_tier_2
+	}
+	county_modifier = {
+		monthly_county_control_growth_add = 0.2
+		development_growth_factor = 0.1
+	}
+
+	next_building = wonder_leofrs_hall_02
+	type = special
+	flag = travel_point_of_interest_martial
+	ai_value = {
+		base = 100
+	}
+}
+
+
+wonder_leofrs_hall_02 = {
+	type_icon = "icon_wonder_edoras.dds"
+	effect_desc = feast_cost_discount_max_desc
+
+	construction_time = slow_construction_time
+	cost_prestige = 750
+	cost_gold = 1000
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 02 }
+		culture = {
+			has_innovation = innovation_house_soldiers
+			has_innovation = innovation_development_01
+		}
+	}
+
+	levy = normal_building_levy_tier_2
+
+	character_modifier = {
+		monthly_piety_gain_per_knight_add = 0.1
+		knight_effectiveness_mult = 0.2
+		monthly_prestige = 0.75
+		men_at_arms_maintenance = -0.075
+	}
+	province_modifier = {
+		supply_limit_mult = 0.15
+		monthly_income = 0.3
+		fort_level = normal_building_fort_level_tier_3
+	}
+	county_modifier = {
+		monthly_county_control_growth_add = 0.25
+		development_growth_factor = 0.15
+	}
+
+	next_building = wonder_leofrs_hall_03
+	type = special
+	flag = travel_point_of_interest_martial
+	ai_value = {
+		base = 100
+	}
+}
+
+
+wonder_leofrs_hall_03 = {
+	type_icon = "icon_wonder_edoras.dds"
+	effect_desc = feast_cost_discount_max_desc
+
+	flag = fully_upgraded
+	construction_time = slow_construction_time
+	cost_prestige = 1250
+	cost_gold = 1750
+	can_construct_potential = {
+		building_requirement_tribal = no
+	}
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 03 }
+		culture = {
+			has_innovation = innovation_development_02
+			has_innovation = innovation_chronicle_writing
+		}
+	}
+
+	levy = normal_building_levy_tier_2
+
+	character_modifier = {
+		monthly_piety_gain_per_knight_add = 0.15
+		knight_effectiveness_mult = 0.3
+		monthly_prestige = 1
+		men_at_arms_maintenance = -0.15
+	}
+	province_modifier = {
+		supply_limit_mult = 0.2
+		monthly_income = 0.4
+		fort_level = normal_building_fort_level_tier_6
+		stationed_maa_damage_mult = 0.2
+	}
+	county_modifier = {
+		monthly_county_control_growth_add = 0.5
+		development_growth_factor = 0.2
+	}
+
+	type = special
+	flag = travel_point_of_interest_martial
+	ai_value = {
+		base = 100
+	}
+}

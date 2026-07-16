@@ -17,4 +17,9 @@
     title:d_undeeps = {
         set_de_jure_liege_title = title:k_leofring
     }
+
+    # Add a special building slot for the capital
+    title:b_tirnhirion.title_province = {
+        add_special_building_slot = wonder_leofrs_hall_01
+    }
 }
