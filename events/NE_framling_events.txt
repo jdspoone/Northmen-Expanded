@@ -101,6 +101,15 @@ NE_framling_events.0004 = {
 		NE_create_leofring_kingdom = yes
 		get_title = title:k_leofring
 
+		# Gain a massive boost to cultural acceptance with the Leofring
+		culture:leofring = {
+			change_cultural_acceptance = {
+				target = culture:framling
+				value = massive_cultural_acceptance_gain
+				desc = cultural_acceptance_gain_granted_title
+			}
+		}
+
 		# Get the Anduin Vale Empire Title
 		get_title = title:e_anduin_vale
 		hidden_effect = {
