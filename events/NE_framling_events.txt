@@ -130,8 +130,9 @@ NE_framling_events.0005 = {
 		name = NE_framling_events.0005.a
 	}
 	option = { 
-		# Also gain a pressed claim to the Kingdom of Rohan
+		# Also gain a pressed claim to the Kingdom of Rohan, at the cost of a level of devotion
         add_pressed_claim = title:k_rohan
+		add_piety_level = -1
 
 		name = NE_framling_events.0005.b
 	}
