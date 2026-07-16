@@ -47,6 +47,11 @@ NE_form_leofring_kingdom_decision_tooltip: "Establish the Leofring Kingdom"
 NE_form_leofring_kingdom_decision_desc: "Our ancestor and namesake Leofr may not have claimed a kingdom in his time, but the Leofring people deserve a realm of our own!"
 NE_form_leofring_kingdom_decision_confirm: "Establish the Leofring Kingdom"
 
+NE_seize_brownlands_decision_title: "Seize the Brownlands"
+NE_seize_brownlands_decision_tooltip: "Seize the Brownlands"
+NE_seize_brownlands_decision_desc: "The Leofring Kingdom must expand if it is to survive. Do we not have a claim to the plains on which our ancestors rode?"
+NE_seize_brownlands_decision_confirm: "Seize the Brownlands"
+
 
 NE_upgrade_beorns_hall_decision_title: "Fortify Beorn's Hall"
 NE_upgrade_beorns_hall_decision_tooltip: "Fortify Beorn's Hall"

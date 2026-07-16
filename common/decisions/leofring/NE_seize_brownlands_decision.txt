@@ -1,0 +1,82 @@
+﻿NE_seize_brownlands_decision = {
+
+	title = NE_seize_brownlands_decision_title
+	selection_tooltip = NE_seize_brownlands_decision_tooltip
+	desc = NE_seize_brownlands_decision_desc
+	confirm_text = NE_seize_brownlands_decision_confirm
+	decision_group_type = realms_in_exile_minor
+
+
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_rohan_04.dds"
+	}
+
+
+	ai_potential = {
+		always = yes
+	}
+
+
+	ai_will_do = {
+		base = 100
+	}
+
+
+	is_shown = {
+        has_title = title:k_leofring
+
+		culture = {
+			has_cultural_pillar = heritage_eotheod
+		}
+	}
+
+
+	cost = {
+		prestige = 750
+	}
+
+
+	is_valid = {
+        AND = {
+            completely_controls = title:d_undeeps
+            completely_controls = title:d_brown_lands
+            completely_controls = title:d_tumcelon
+        }
+        
+		prestige_level >= high_prestige_level
+	}
+
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+
+	effect = {
+		# Integrate the duchies of the Brownloands and Tumcelon into the Leofring Kingdom
+		title:d_brown_lands = { 
+			set_de_jure_liege_title = title:k_leofring 
+		}
+
+		title:d_tumcelon = { 
+			set_de_jure_liege_title = title:k_leofring 
+		}
+
+		# Destroy the now landless Brownlands kingdom title
+		destroy_title = title:k_brownlands
+
+        trigger_event = NE_leofring_events.0002
+	}
+
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 36
+		empire = 48
+		hegemony = 0
+	}
+}
