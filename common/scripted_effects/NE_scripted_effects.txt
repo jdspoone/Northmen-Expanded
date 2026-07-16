@@ -1,0 +1,20 @@
+﻿NE_create_leofring_kingdom = {
+
+    # By default, the Leofring Kingdom is de jure part of the Anduin Vale Empire
+    title:k_leofring = { 
+        set_de_jure_liege_title = title:e_anduin_vale
+    }
+
+    # By default, the Leofring Kingdom is composed of Drownholt, Parth Celebrant, and the Undeeps
+    title:d_drownholt = { 
+        set_de_jure_liege_title = title:k_leofring 
+    }
+
+    title:d_parth_celebrant = { 
+        set_de_jure_liege_title = title:k_leofring 
+    }
+
+    title:d_undeeps = {
+        set_de_jure_liege_title = title:k_leofring
+    }
+}
