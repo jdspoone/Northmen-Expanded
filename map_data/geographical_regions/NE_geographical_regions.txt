@@ -1,0 +1,7 @@
+﻿NE_core_leofring_lands = {
+	duchies = {
+        d_drownholt
+        d_parth_celebrant
+        d_undeeps
+	}
+}

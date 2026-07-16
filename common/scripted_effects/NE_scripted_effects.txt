@@ -22,4 +22,10 @@
     title:b_tirnhirion.title_province = {
         add_special_building_slot = wonder_leofrs_hall_01
     }
+
+    # Ensure the Leofring are the dominant group in the core of the new kingdom
+		every_county_in_region = {
+			region = NE_core_leofring_lands
+            set_county_culture = culture:leofring
+		}
 }
