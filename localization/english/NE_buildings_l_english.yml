@@ -16,7 +16,7 @@ building_wonder_melburg_walls_03_desc: "The stone walls have been expanded well 
 building_type_wonder_beorns_hall_02: "$building_wonder_beorns_hall_02$"
 building_type_wonder_beorns_hall_02_desc: "$building_wonder_beorns_hall_02$"
 building_wonder_beorns_hall_02: "Beorn's Fortress"
-building_wonder_beorns_hall_02_desc: "Beorn's hall has grown into an impressive fortress, combining the treetop architecture of the Woodmen along with more traditional Northron fortifications."
+building_wonder_beorns_hall_02_desc: "Beorn's Hall has grown into an impressive fortress, combining the treetop architecture of the Woodmen along with more traditional Northron fortifications."
 
 
 building_type_wonder_leofrs_hall_01: "$building_wonder_leofrs_hall_01$"
