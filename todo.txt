@@ -1,11 +1,6 @@
 ﻿When integrating the Leofring, establishing the Leofring Kingdom should
-    -convert all territory in the Kingdom to Leofring culture
-    -dramatically increase Leofring cultural acceptance
     -potentially grant Kingdom to some member of the Leofring dynasty, if it still exists...
-
-Extend decision to claim dominion over the Rohirrim with multiple options
-    -by default, just get claim to the Empire title and leave the Eorling in control of the Riddermark
-    -or claim both the empire and the kingdom title, at the cost of a level of devotion
+    -add option to play as this new king of the Leofring?
 
 Decision to restore the Kingdom of Rhovanion as a descendant culture
     -Either return the Rhovanirim to their ancestral lands, or claim the kingdom for your own culture?
@@ -18,12 +13,11 @@ Decision to restore Radagast to Rhosgobel
     -or by special CB? probably the more complicated way of doing it
 
 Special CB available to Northron and Eotheod heritage rulers against easterlings
+    -Perhaps available in traditional Northmen realms (Rohan, Anduin, Rhovanion?)
 
 Leofring Kingdom stuff
     -choose between de jure empire?
-    -decision to integrate the remainder of the Brownlands
-    -Leofr's Hall in Drownholt
-        -Similar to Framsburg
+        -subsequent decisions, probably better to avoid doing it in the intial creation decision
     -Hall of the Fae in Parth Celebrant
         -improve relations with Galadriel? More social/diplomatic boost
 
@@ -41,7 +35,11 @@ Improve naming, bonuses, and flavor text for Beorn's Hall upgrade decision
     -ongoing, will need feedback...
 
 Skinchanger warriors MaA
+    -currently heavily based on the Rhunnic War Drakes
     -improve stat balancing
     -icons and images
-    -flavor text
     -require special decision to unlock recruitment?
+
+New Artifacts
+    -More Framling specific artifacts?
+    -Special Anduin Vale Empire crown for using decision to get empire title

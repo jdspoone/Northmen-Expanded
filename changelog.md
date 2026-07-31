@@ -55,3 +55,10 @@
 - Added options to either integrate Leofring directly into the Eotheod Kingdom, or create a vassal Leofring Kingdom within the Anduin Vale
 - Added decision for Valemen/Woodmen rulers of the Anduin Vale Kingdom to upgrade Beorn's Hall into a proper fortress
 - Valemen and Woodmen rulers with the Skinchanger trait can now recruit a new Skingchanger monster-type MaA unit
+
+# 1.1.1
+- Added new special building for Thorlorien, available after forming the Leofring Kingdom (currently just a copy of Edoras, this will be improved)
+- Added decision for rulers of the Leofring Kingdom to integrate the remainder of the Brownlands into the Leofring Kingdom
+- Convert the entirety of Drownholt, Parth Celebrant, and the Undeeps to Leofring culture upon creation of the Leofring Kingdom
+- Rulers of the Eotheod Kingdom and Anduin Vale Empire who opt to get a pressed claim to the Kingdom of Rohan will now lose a level of devotion
+- Choosing to create the Leofring Kingdom instead of integrating the Leofring lands directly into the Eotheod Kingdom will result in a massive cultural acceptance bonus between the Framling and the Leofring

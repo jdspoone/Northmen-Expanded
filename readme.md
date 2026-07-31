@@ -19,7 +19,9 @@ A simple submod for Realms in Exile adding more decisions, special buildings, an
 
 ### Leofring Content:
 
-- Leofring rulers can form a new Leofring Kingdom in the lower Anduin Vale (This is pretty bare-bones at the moment, additional Leofring content will be forthcoming)
+- Leofring rulers can form a new Leofring Kingdom in the lower Anduin Vale
+- After creating the Leofring Kingdom, a new upgradeable special building is available in the capital Drownholt (currently just a copy of Edoras, I plan to differentiate and improve this)
+- Rulers of the Leofring Kingdom can integrate the remaining duchies of the Brownlands into the Leofring Kingdom
 
 ### Woodmen/Valemen Content
 
