@@ -25,6 +25,7 @@ A simple submod for Realms in Exile adding more decisions, special buildings, an
 
 ### Woodmen/Valemen Content
 
+- Woodmen/Valemen rulers can restore Radagast to Rhosgobel if he has lost the title
 - Rulers of the Anduin Vale Kingdom can further upgrade Melburg
 - Rulers of the Anduin Vale Kingdom can upgrade Beorn's Hall into Beorn's Fortress
 - Valemen and Woodmen rulers who are Skinchangers themselves can recruit a new Skinchanger monster-type MaA
@@ -35,6 +36,9 @@ Northmen Expanded must be placed below [LotR: Realms in Exile](https://steamcomm
 
 ## Compatibility
 Decisions to upgrade Framsburg and Beorn's Hall will unfortunately conflict with the evil Dol Guldur and Gundabad decisions involving the Anduin Vale
+
+## GitHub
+The git repository for the project can be found [here](https://github.com/jdspoone/Northmen-Expanded)
 
 ## Feedback
 Please feel free to leave feedback or suggestions in the comments! I am particularly interested in your thoughts on the balance of content added by this mod as compared to Realms in Exile generally.

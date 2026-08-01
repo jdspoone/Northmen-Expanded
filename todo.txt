@@ -9,8 +9,8 @@ Add decision for rulers of Eothod kingdom to get ability to sail in major rivers
     -perhaps as a result of holding the walled port city of melburg?
 
 Decision to restore Radagast to Rhosgobel
-    -via decision if you own the county
-    -or by special CB? probably the more complicated way of doing it
+    -require the year being >= 5433 (Radagast has settled Rhosgobel)
+    -extend to allow making Radagst a vassal?
 
 Special CB available to Northron and Eotheod heritage rulers against easterlings
     -Perhaps available in traditional Northmen realms (Rohan, Anduin, Rhovanion?)

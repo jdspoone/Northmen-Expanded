@@ -62,3 +62,7 @@
 - Convert the entirety of Drownholt, Parth Celebrant, and the Undeeps to Leofring culture upon creation of the Leofring Kingdom
 - Rulers of the Eotheod Kingdom and Anduin Vale Empire who opt to get a pressed claim to the Kingdom of Rohan will now lose a level of devotion
 - Choosing to create the Leofring Kingdom instead of integrating the Leofring lands directly into the Eotheod Kingdom will result in a massive cultural acceptance bonus between the Framling and the Leofring
+
+# 1.1.2
+- Added decision for Valemen/Woodmen rulers to restore Radagast to Rhosgobel if he has lost the title
+- Improvements to various localizations
