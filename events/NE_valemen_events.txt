@@ -18,3 +18,35 @@ NE_valemen_events.0001 = {
 		name = NE_valemen_events.0001.a
 	}
 }
+
+
+# Restore Radagast to Rhosgobel Decision
+NE_valemen_events.0002 = { 
+	content_source = realms_dlc
+	type = character_event
+	title = NE_valemen_events.0002.t
+	desc = NE_valemen_events.0002.desc
+	theme = rohan_theme
+	override_background = { reference = carrock }
+	left_portrait = {
+		character = root
+		animation = marshal
+	}
+	
+	# Restore Radagast as an independent ruler
+	option = { 
+		name = NE_valemen_events.0002.a
+	}
+
+	# Restore Radagast an a protectorate
+	option = { 
+		character:lineofradagast = {
+			start_tributary = {
+				contract_group = tributary_protectorate
+				suzerain = root
+			}
+		}
+		
+		name = NE_valemen_events.0002.b
+	}
+}

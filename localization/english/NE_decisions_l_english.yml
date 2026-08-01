@@ -57,3 +57,9 @@ NE_upgrade_beorns_hall_decision_title: "Fortify Beorn's Hall"
 NE_upgrade_beorns_hall_decision_tooltip: "Fortify Beorn's Hall"
 NE_upgrade_beorns_hall_decision_desc: "Having claimed the Kingdom of the Anduin Vale, Beorn's Hall must be fortified for the benefit of the realm!"
 NE_upgrade_beorns_hall_decision_confirm: "Fortify Beorn's Hall"
+
+
+NS_restore_rhosgobel_decision_title: "Restore Radagast to Rhosgobel"
+NS_restore_rhosgobel_decision_tooltip: "Restore Radagast to Rhosgobel"
+NS_restore_rhosgobel_decision_desc: "Now that Rhosgobel is within my realm I can restore it to it's rightful ruler, Radagast the Brown!"
+NS_restore_rhosgobel_decision_confirm: "Restore Radagast to Rhosgobel"

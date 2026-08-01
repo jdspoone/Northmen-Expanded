@@ -50,3 +50,9 @@ NE_leofring_events.0002.a: "Seize the Brownlands!"
 NE_valemen_events.0001.t: "Beorn's Fortress"
 NE_valemen_events.0001.desc: "Having claimed the Kingdom of the Anduin Vale, Beorn's Hall must be fortified for the benefit of the realm!"
 NE_valemen_events.0001.a: "Expand Beorn's Hall!"
+
+
+NE_valemen_events.0002.t: "Beorn's Fortress"
+NE_valemen_events.0002.desc: "Having claimed the Kingdom of the Anduin Vale, Beorn's Hall must be fortified for the benefit of the realm!"
+NE_valemen_events.0002.a: "Radagast will be restored to Rhosgobel!"
+NE_valemen_events.0002.b: "I will guarantee Radagast's independence as my protectorate!"
