@@ -21,17 +21,17 @@ building_wonder_beorns_hall_02_desc: "Beorn's Hall has grown into an impressive 
 
 building_type_wonder_leofrs_hall_01: "$building_wonder_leofrs_hall_01$"
 building_type_wonder_leofrs_hall_01_desc: "$building_wonder_leofrs_hall_01$"
-building_wonder_leofrs_hall_01: "Leofr's Hall 1"
-building_wonder_leofrs_hall_01_desc: "Adequate flavour text pending..."
+building_wonder_leofrs_hall_01: "Leofr's Hall"
+building_wonder_leofrs_hall_01_desc: "Built on the highest hill of Drownholt, this great hall stands as a monument to the deeds of Leofr."
 
 
 building_type_wonder_leofrs_hall_02: "$building_wonder_leofrs_hall_02$"
 building_type_wonder_leofrs_hall_02_desc: "$building_wonder_leofrs_hall_02$"
-building_wonder_leofrs_hall_02: "Leofr's Hall 2"
-building_wonder_leofrs_hall_02_desc: "Adequate flavour text pending..."
+building_wonder_leofrs_hall_02: "Leofr's Ringfort"
+building_wonder_leofrs_hall_02_desc: "Fortifications of earth and timber have grown up around the central hall, ensuring the safety of the kings of the Leofring."
 
 
 building_type_wonder_leofrs_hall_03: "$building_wonder_leofrs_hall_03$"
 building_type_wonder_leofrs_hall_03_desc: "$building_wonder_leofrs_hall_03$"
-building_wonder_leofrs_hall_03: "Leofr's Hall 3"
-building_wonder_leofrs_hall_03_desc: "Adequate flavour text pending..."
+building_wonder_leofrs_hall_03: "The Citadel of the Riders"
+building_wonder_leofrs_hall_03_desc: "A true stone fortress now towers over Drownholt, a symbol of the dominance of the sons of Leofr over the lower Anduin Vale."
